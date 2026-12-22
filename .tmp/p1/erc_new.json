@@ -1,0 +1,1562 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-22T21:26:34+0700",
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "9.0.9",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/502e972e-b7e7-429f-b32b-1507964607e8",
+            "violations": [
+                {
+                    "description": "Hierarchical label \"3v3_analog\" in root sheet cannot be connected to non-existent parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label '3v3_analog'",
+                            "pos": {
+                                "x": 0.762,
+                                "y": 0.5715
+                            },
+                            "uuid": "43f9ab9c-8985-4ccc-bae7-0bf99232bfb1"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Hierarchical label \"u1_sda/mosi\" in root sheet cannot be connected to non-existent parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'u1_sda/mosi'",
+                            "pos": {
+                                "x": 0.8128,
+                                "y": 0.8001
+                            },
+                            "uuid": "d714e727-125e-4769-90ed-381a26f16b39"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Hierarchical label \"u1_micbias\" in root sheet cannot be connected to non-existent parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'u1_micbias'",
+                            "pos": {
+                                "x": 0.8636,
+                                "y": 0.8763
+                            },
+                            "uuid": "7746d5df-804d-4933-a4c3-52fa70e64405"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Hierarchical label \"u1_scl/ss\" in root sheet cannot be connected to non-existent parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'u1_scl/ss'",
+                            "pos": {
+                                "x": 1.0414,
+                                "y": 0.7747
+                            },
+                            "uuid": "6c37f6cb-9432-4d15-af41-ce7bc7375bba"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Wires not connected to anything",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 0.0508 mm",
+                            "pos": {
+                                "x": 0.9144,
+                                "y": 0.9525
+                            },
+                            "uuid": "144e7e9d-d413-47a5-8b8e-d7c8504290b5"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "wire_dangling"
+                },
+                {
+                    "description": "Wires not connected to anything",
+                    "items": [
+                        {
+                            "description": "Vertical Wire, length 0.0445 mm",
+                            "pos": {
+                                "x": 1.27635,
+                                "y": 0.50165
+                            },
+                            "uuid": "1c6f4259-96df-4241-a828-15bf339517a1"
+                        },
+                        {
+                            "description": "Horizontal Wire, length 0.1143 mm",
+                            "pos": {
+                                "x": 1.16205,
+                                "y": 0.5461
+                            },
+                            "uuid": "3495005e-de78-499f-928f-f530a0c7bb6f"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "wire_dangling"
+                },
+                {
+                    "description": "Hierarchical label \"u1_reset\" in root sheet cannot be connected to non-existent parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'u1_reset'",
+                            "pos": {
+                                "x": 1.27,
+                                "y": 0.6985
+                            },
+                            "uuid": "b454b8b9-6531-47af-baf7-2913a0ab3c01"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Wires not connected to anything",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 0.1143 mm",
+                            "pos": {
+                                "x": 1.39065,
+                                "y": 0.5207
+                            },
+                            "uuid": "11314996-0d01-45dc-97a6-ad0e985e3c4c"
+                        },
+                        {
+                            "description": "Horizontal Wire, length 0.0698 mm",
+                            "pos": {
+                                "x": 1.50495,
+                                "y": 0.5207
+                            },
+                            "uuid": "60944046-7d94-4a23-9388-c5b2b60e7226"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "wire_dangling"
+                },
+                {
+                    "description": "Hierarchical label \"MIC_in_R1\" in root sheet cannot be connected to non-existent parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'MIC_in_R1'",
+                            "pos": {
+                                "x": 0.9398,
+                                "y": 1.1684
+                            },
+                            "uuid": "707e8611-ee49-47de-a613-89ef1faea5e8"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Hierarchical label \"MIC_in_L1\" in root sheet cannot be connected to non-existent parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'MIC_in_L1'",
+                            "pos": {
+                                "x": 1.0541,
+                                "y": 1.0668
+                            },
+                            "uuid": "d2056c7f-e688-4acb-94ed-6fe94d555c3a"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR01 Pin 1 [Power input, Line]",
+                            "pos": {
+                                "x": 1.45415,
+                                "y": 0.37465
+                            },
+                            "uuid": "b63c012d-e628-42ae-8073-76a8368ce704"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Hierarchical label \"MIC_in_R2\" in root sheet cannot be connected to non-existent parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'MIC_in_R2'",
+                            "pos": {
+                                "x": 0.8001,
+                                "y": 1.2954
+                            },
+                            "uuid": "6fc9f7d0-f720-4971-af14-05f32c01ce31"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Hierarchical label \"MIC_in_L2\" in root sheet cannot be connected to non-existent parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'MIC_in_L2'",
+                            "pos": {
+                                "x": 0.8001,
+                                "y": 1.4224
+                            },
+                            "uuid": "ce773458-2850-40af-8ec6-9df3a0605e9c"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 26 [LDOIN/HPVDD, Power input, Line]",
+                            "pos": {
+                                "x": 1.5748,
+                                "y": 0.5715
+                            },
+                            "uuid": "6300cca4-5129-40c9-b787-236296205262"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 6 [IOVDD, Power input, Line]",
+                            "pos": {
+                                "x": 1.5748,
+                                "y": 0.5969
+                            },
+                            "uuid": "20f4d63f-d3e1-4ca3-833f-b7cdc56dea57"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Wires not connected to anything",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 0.0762 mm",
+                            "pos": {
+                                "x": 1.5748,
+                                "y": 0.7493
+                            },
+                            "uuid": "1a309e76-e253-434a-85d5-63cc5bbed578"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "wire_dangling"
+                },
+                {
+                    "description": "Label not connected to anything",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'u1_miso/mfp4'",
+                            "pos": {
+                                "x": 1.5748,
+                                "y": 0.8255
+                            },
+                            "uuid": "cf69fba1-546f-4209-b420-03d9ac10adac"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Hierarchical label \"u1_miso/mfp4\" in root sheet cannot be connected to non-existent parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'u1_miso/mfp4'",
+                            "pos": {
+                                "x": 1.5748,
+                                "y": 0.8255
+                            },
+                            "uuid": "cf69fba1-546f-4209-b420-03d9ac10adac"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Label not connected to anything",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'u1_sck/mfp3'",
+                            "pos": {
+                                "x": 1.5748,
+                                "y": 0.8509
+                            },
+                            "uuid": "64c770f0-bd5d-4071-8c5a-a7f433626de7"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Hierarchical label \"u1_sck/mfp3\" in root sheet cannot be connected to non-existent parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'u1_sck/mfp3'",
+                            "pos": {
+                                "x": 1.5748,
+                                "y": 0.8509
+                            },
+                            "uuid": "64c770f0-bd5d-4071-8c5a-a7f433626de7"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 8 [SCLK/MFP3, Input, Clock]",
+                            "pos": {
+                                "x": 1.5748,
+                                "y": 0.8509
+                            },
+                            "uuid": "ba504246-17f8-484e-b2ed-1371869253b0"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Label not connected to anything",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'u1_mfp5'",
+                            "pos": {
+                                "x": 1.5748,
+                                "y": 0.9017
+                            },
+                            "uuid": "74bf9f08-e1ff-4a8d-be19-90fa11a67ced"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Hierarchical label \"u1_mfp5\" in root sheet cannot be connected to non-existent parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'u1_mfp5'",
+                            "pos": {
+                                "x": 1.5748,
+                                "y": 0.9017
+                            },
+                            "uuid": "74bf9f08-e1ff-4a8d-be19-90fa11a67ced"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 32 [GPIO/MFP5, Input, Line]",
+                            "pos": {
+                                "x": 1.5748,
+                                "y": 0.9017
+                            },
+                            "uuid": "99761824-ec89-42f0-ab8b-8775575163e9"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Hierarchical label \"MIC_in_L1\" in root sheet cannot be connected to non-existent parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'MIC_in_L1'",
+                            "pos": {
+                                "x": 1.5748,
+                                "y": 0.9525
+                            },
+                            "uuid": "25c89605-f603-451d-ba1f-2f3efd0a57aa"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Hierarchical label \"MIC_in_L2\" in root sheet cannot be connected to non-existent parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'MIC_in_L2'",
+                            "pos": {
+                                "x": 1.5748,
+                                "y": 0.9779
+                            },
+                            "uuid": "dfde357d-160f-4251-a900-69d372ca147b"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Label not connected to anything",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'MIC_in_L3'",
+                            "pos": {
+                                "x": 1.5748,
+                                "y": 1.0033
+                            },
+                            "uuid": "e9c0a91e-d343-4977-9a4c-2775159ab97f"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Hierarchical label \"MIC_in_L3\" in root sheet cannot be connected to non-existent parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'MIC_in_L3'",
+                            "pos": {
+                                "x": 1.5748,
+                                "y": 1.0033
+                            },
+                            "uuid": "e9c0a91e-d343-4977-9a4c-2775159ab97f"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 20 [IN3_L, Input, Line]",
+                            "pos": {
+                                "x": 1.5748,
+                                "y": 1.0033
+                            },
+                            "uuid": "e287925f-7608-4bf0-97de-7214221a6fbd"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Hierarchical label \"MIC_in_R1\" in root sheet cannot be connected to non-existent parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'MIC_in_R1'",
+                            "pos": {
+                                "x": 1.5748,
+                                "y": 1.0287
+                            },
+                            "uuid": "06a42c0e-20a2-4f38-985c-0a3f8f017d4c"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Hierarchical label \"MIC_in_R2\" in root sheet cannot be connected to non-existent parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'MIC_in_R2'",
+                            "pos": {
+                                "x": 1.5748,
+                                "y": 1.0541
+                            },
+                            "uuid": "dcd8d8c9-2425-4fbd-889b-e79667f9b344"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Label not connected to anything",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'MIC_in_R3'",
+                            "pos": {
+                                "x": 1.5748,
+                                "y": 1.0795
+                            },
+                            "uuid": "16214fc9-0b95-414f-b7da-ea423f21d527"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Hierarchical label \"MIC_in_R3\" in root sheet cannot be connected to non-existent parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'MIC_in_R3'",
+                            "pos": {
+                                "x": 1.5748,
+                                "y": 1.0795
+                            },
+                            "uuid": "16214fc9-0b95-414f-b7da-ea423f21d527"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 21 [IN3_R, Input, Line]",
+                            "pos": {
+                                "x": 1.5748,
+                                "y": 1.0795
+                            },
+                            "uuid": "89b88309-42e7-47d4-9e98-c8b9f113ec91"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Hierarchical label \"u1_micbias\" in root sheet cannot be connected to non-existent parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'u1_micbias'",
+                            "pos": {
+                                "x": 2.0828,
+                                "y": 0.6731
+                            },
+                            "uuid": "b4dba48a-787a-4bea-b620-dee9525b2be8"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Wires not connected to anything",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 0.1080 mm",
+                            "pos": {
+                                "x": 2.0828,
+                                "y": 0.6985
+                            },
+                            "uuid": "55e3fb20-1ebf-4fde-bb1e-0ceb7202abba"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "wire_dangling"
+                },
+                {
+                    "description": "Wires not connected to anything",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 0.2540 mm",
+                            "pos": {
+                                "x": 2.0828,
+                                "y": 0.7747
+                            },
+                            "uuid": "fe2af027-4a16-4e65-a7fc-676139fe292e"
+                        },
+                        {
+                            "description": "Vertical Wire, length 0.4445 mm",
+                            "pos": {
+                                "x": 2.3368,
+                                "y": 0.7747
+                            },
+                            "uuid": "17e06c76-5987-48c5-9391-177ec802e8bb"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "wire_dangling"
+                },
+                {
+                    "description": "Wires not connected to anything",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 0.3048 mm",
+                            "pos": {
+                                "x": 2.0828,
+                                "y": 0.8509
+                            },
+                            "uuid": "c9ceaccd-6794-4731-9534-a44b335660ee"
+                        },
+                        {
+                            "description": "Vertical Wire, length 0.3683 mm",
+                            "pos": {
+                                "x": 2.3876,
+                                "y": 0.8509
+                            },
+                            "uuid": "3dd193e8-b64f-4154-8845-dd03226846e2"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "wire_dangling"
+                },
+                {
+                    "description": "Wires not connected to anything",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 0.3556 mm",
+                            "pos": {
+                                "x": 2.0828,
+                                "y": 0.9017
+                            },
+                            "uuid": "9bc78316-30f4-4752-bb61-65453be20c6b"
+                        },
+                        {
+                            "description": "Horizontal Wire, length 0.0762 mm",
+                            "pos": {
+                                "x": 2.4384,
+                                "y": 0.635
+                            },
+                            "uuid": "dfa96d1f-90b7-4d5b-bff2-cae03fbd2752"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "wire_dangling"
+                },
+                {
+                    "description": "Wires not connected to anything",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 0.0889 mm",
+                            "pos": {
+                                "x": 2.0828,
+                                "y": 0.9779
+                            },
+                            "uuid": "8fb00e00-aefd-449e-93d2-99b25787510a"
+                        },
+                        {
+                            "description": "Horizontal Wire, length 0.0381 mm",
+                            "pos": {
+                                "x": 2.1717,
+                                "y": 1.3716
+                            },
+                            "uuid": "9532a92e-1c10-4205-856f-fa984f2d2521"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "wire_dangling"
+                },
+                {
+                    "description": "Wires not connected to anything",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 0.0635 mm",
+                            "pos": {
+                                "x": 2.0828,
+                                "y": 1.0287
+                            },
+                            "uuid": "e5f88bff-f10d-4a8f-98ce-36e61de6231f"
+                        },
+                        {
+                            "description": "Vertical Wire, length 0.6477 mm",
+                            "pos": {
+                                "x": 2.1463,
+                                "y": 1.0287
+                            },
+                            "uuid": "ddffc976-3aca-44d9-8731-da40786857be"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "wire_dangling"
+                },
+                {
+                    "description": "Wires not connected to anything",
+                    "items": [
+                        {
+                            "description": "Vertical Wire, length 0.3937 mm",
+                            "pos": {
+                                "x": 2.3622,
+                                "y": 0.8001
+                            },
+                            "uuid": "bd5aaa81-6bc0-48a8-ae87-80786b8bb3ac"
+                        },
+                        {
+                            "description": "Horizontal Wire, length 0.2794 mm",
+                            "pos": {
+                                "x": 2.0828,
+                                "y": 0.8001
+                            },
+                            "uuid": "f505d9ad-2eaa-4494-9d88-8d70bb05a66d"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "wire_dangling"
+                },
+                {
+                    "description": "Wires not connected to anything",
+                    "items": [
+                        {
+                            "description": "Vertical Wire, length 0.3175 mm",
+                            "pos": {
+                                "x": 2.413,
+                                "y": 0.8763
+                            },
+                            "uuid": "8d817b60-1bb1-47de-9538-439cd4801d93"
+                        },
+                        {
+                            "description": "Horizontal Wire, length 0.3302 mm",
+                            "pos": {
+                                "x": 2.0828,
+                                "y": 0.8763
+                            },
+                            "uuid": "2b4e6fff-bd45-4dd6-a904-52985dbed2be"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "wire_dangling"
+                },
+                {
+                    "description": "Label not connected to anything",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'u1_dout'",
+                            "pos": {
+                                "x": 2.5908,
+                                "y": 0.3302
+                            },
+                            "uuid": "adfeddd8-a1f8-4f9d-96d6-04c4752a2331"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Hierarchical label \"u1_dout\" in root sheet cannot be connected to non-existent parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'u1_dout'",
+                            "pos": {
+                                "x": 2.5908,
+                                "y": 0.3302
+                            },
+                            "uuid": "adfeddd8-a1f8-4f9d-96d6-04c4752a2331"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Label not connected to anything",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'u1_din'",
+                            "pos": {
+                                "x": 2.5908,
+                                "y": 0.4064
+                            },
+                            "uuid": "5f64db02-8f35-460e-8c7c-9fbd5a281fd5"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Hierarchical label \"u1_din\" in root sheet cannot be connected to non-existent parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'u1_din'",
+                            "pos": {
+                                "x": 2.5908,
+                                "y": 0.4064
+                            },
+                            "uuid": "5f64db02-8f35-460e-8c7c-9fbd5a281fd5"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Label not connected to anything",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'u1_mclk'",
+                            "pos": {
+                                "x": 2.5908,
+                                "y": 0.4826
+                            },
+                            "uuid": "6f17dae0-1f31-432c-8fe1-3cb0fb2d3fb6"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Hierarchical label \"u1_mclk\" in root sheet cannot be connected to non-existent parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'u1_mclk'",
+                            "pos": {
+                                "x": 2.5908,
+                                "y": 0.4826
+                            },
+                            "uuid": "6f17dae0-1f31-432c-8fe1-3cb0fb2d3fb6"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Label not connected to anything",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'u1_bclk'",
+                            "pos": {
+                                "x": 2.5908,
+                                "y": 0.5588
+                            },
+                            "uuid": "2a524e89-6ce4-4381-9838-626b6bcf0647"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Hierarchical label \"u1_bclk\" in root sheet cannot be connected to non-existent parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'u1_bclk'",
+                            "pos": {
+                                "x": 2.5908,
+                                "y": 0.5588
+                            },
+                            "uuid": "2a524e89-6ce4-4381-9838-626b6bcf0647"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Label not connected to anything",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'u1_wclk'",
+                            "pos": {
+                                "x": 2.5908,
+                                "y": 0.635
+                            },
+                            "uuid": "97df8917-213d-4a9b-b642-b2f2100a0ca4"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Hierarchical label \"u1_wclk\" in root sheet cannot be connected to non-existent parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'u1_wclk'",
+                            "pos": {
+                                "x": 2.5908,
+                                "y": 0.635
+                            },
+                            "uuid": "97df8917-213d-4a9b-b642-b2f2100a0ca4"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Hierarchical label \"codec_lol\" in root sheet cannot be connected to non-existent parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'codec_lol'",
+                            "pos": {
+                                "x": 2.3622,
+                                "y": 1.397
+                            },
+                            "uuid": "459bba58-459b-43f2-b466-18d613402f27"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Hierarchical label \"codec_lor\" in root sheet cannot be connected to non-existent parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'codec_lor'",
+                            "pos": {
+                                "x": 2.3622,
+                                "y": 1.7018
+                            },
+                            "uuid": "68f8ae47-c06c-4d3b-8cb5-edc6415ec841"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 0.1143 mm",
+                            "pos": {
+                                "x": 0.81915,
+                                "y": 0.40005
+                            },
+                            "uuid": "00e54fb6-7eca-456d-b360-09ef4d6a2421"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Vertical Wire, length 0.0254 mm",
+                            "pos": {
+                                "x": 0.81915,
+                                "y": 0.42545
+                            },
+                            "uuid": "1b1ea834-2a22-4c2e-945b-cc5696f502df"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Symbol C5 Pin 1 [Passive, Line]",
+                            "pos": {
+                                "x": 0.81915,
+                                "y": 0.42545
+                            },
+                            "uuid": "dff2d884-43f3-4a57-8dd1-d319c4f8cf08"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Vertical Wire, length 0.0698 mm",
+                            "pos": {
+                                "x": 0.81915,
+                                "y": 0.50165
+                            },
+                            "uuid": "cef6bd73-242d-40be-a995-1e2bde30ef37"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 0.1143 mm",
+                            "pos": {
+                                "x": 0.81915,
+                                "y": 0.5715
+                            },
+                            "uuid": "2c6dfce4-60be-4b44-b94f-51c140029f0e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 0.0571 mm",
+                            "pos": {
+                                "x": 0.762,
+                                "y": 0.5715
+                            },
+                            "uuid": "779d6daa-b74a-440e-97b4-7a92dabc72c6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 0.1143 mm",
+                            "pos": {
+                                "x": 0.93345,
+                                "y": 0.40005
+                            },
+                            "uuid": "9b494626-17cd-49e0-848d-8b2322d39d67"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Symbol C4 Pin 1 [Passive, Line]",
+                            "pos": {
+                                "x": 0.93345,
+                                "y": 0.42545
+                            },
+                            "uuid": "78e0753f-828e-4cb9-bf32-f6afc74fc776"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Vertical Wire, length 0.0254 mm",
+                            "pos": {
+                                "x": 0.93345,
+                                "y": 0.42545
+                            },
+                            "uuid": "a80e79ae-d889-404a-834a-4885e6c710b9"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Vertical Wire, length 0.0698 mm",
+                            "pos": {
+                                "x": 0.93345,
+                                "y": 0.50165
+                            },
+                            "uuid": "a326b737-4d9f-4461-98c6-425686fe4c4f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 0.1143 mm",
+                            "pos": {
+                                "x": 0.93345,
+                                "y": 0.5715
+                            },
+                            "uuid": "793196c6-0750-4283-bb9f-61cab4227e40"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 0.1143 mm",
+                            "pos": {
+                                "x": 1.04775,
+                                "y": 0.40005
+                            },
+                            "uuid": "555ec8f3-1bf8-43c0-a097-66f447aeb08e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Vertical Wire, length 0.0254 mm",
+                            "pos": {
+                                "x": 1.04775,
+                                "y": 0.42545
+                            },
+                            "uuid": "2001bd56-1a1a-48b7-bb3c-beba0a72598e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Symbol C3 Pin 1 [Passive, Line]",
+                            "pos": {
+                                "x": 1.04775,
+                                "y": 0.42545
+                            },
+                            "uuid": "68ad49be-cc6b-4f08-9b24-f66b8a4c7f07"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Vertical Wire, length 0.0698 mm",
+                            "pos": {
+                                "x": 1.04775,
+                                "y": 0.50165
+                            },
+                            "uuid": "43da8e46-a21d-45cc-be20-e89d87bf5baa"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 0.3619 mm",
+                            "pos": {
+                                "x": 1.04775,
+                                "y": 0.5715
+                            },
+                            "uuid": "5ac1daeb-b4bb-40b4-bb33-48c94994be54"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 0.1143 mm",
+                            "pos": {
+                                "x": 1.16205,
+                                "y": 0.40005
+                            },
+                            "uuid": "732e0f3d-42cd-4bb5-b1ec-e2101dd3f07b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Symbol C27 Pin 1 [Passive, Line]",
+                            "pos": {
+                                "x": 1.16205,
+                                "y": 0.42545
+                            },
+                            "uuid": "82075101-d3b1-4620-9d1c-dc1d022498fb"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Vertical Wire, length 0.0254 mm",
+                            "pos": {
+                                "x": 1.16205,
+                                "y": 0.42545
+                            },
+                            "uuid": "cf2c0018-40ee-4cad-b3cd-685dd5e2ff7b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Vertical Wire, length 0.0445 mm",
+                            "pos": {
+                                "x": 1.16205,
+                                "y": 0.50165
+                            },
+                            "uuid": "4b2abc95-06c3-4762-8f55-b09c532a2ee9"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 0.1143 mm",
+                            "pos": {
+                                "x": 1.16205,
+                                "y": 0.5461
+                            },
+                            "uuid": "3495005e-de78-499f-928f-f530a0c7bb6f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 0.1143 mm",
+                            "pos": {
+                                "x": 1.27635,
+                                "y": 0.40005
+                            },
+                            "uuid": "eb03723d-0ea0-4209-9a15-99a7548733aa"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Vertical Wire, length 0.0254 mm",
+                            "pos": {
+                                "x": 1.27635,
+                                "y": 0.42545
+                            },
+                            "uuid": "7c3fc6db-3992-4c48-8423-a524d4b92ac6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Symbol C1 Pin 1 [Passive, Line]",
+                            "pos": {
+                                "x": 1.27635,
+                                "y": 0.42545
+                            },
+                            "uuid": "7d874a17-1cda-4434-bb10-cf68f9dd12ba"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Vertical Wire, length 0.0445 mm",
+                            "pos": {
+                                "x": 1.27635,
+                                "y": 0.50165
+                            },
+                            "uuid": "1c6f4259-96df-4241-a828-15bf339517a1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 0.2984 mm",
+                            "pos": {
+                                "x": 1.27635,
+                                "y": 0.5461
+                            },
+                            "uuid": "b88e7e1c-9061-474b-86aa-c9681be64139"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 0.0635 mm",
+                            "pos": {
+                                "x": 1.39065,
+                                "y": 0.40005
+                            },
+                            "uuid": "ce46500e-27f9-4fa4-b728-60dc12e6cd86"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Symbol C26 Pin 1 [Passive, Line]",
+                            "pos": {
+                                "x": 1.39065,
+                                "y": 0.42545
+                            },
+                            "uuid": "851a0b49-0ec8-4db7-946d-d9f382bd82c7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Vertical Wire, length 0.0254 mm",
+                            "pos": {
+                                "x": 1.39065,
+                                "y": 0.42545
+                            },
+                            "uuid": "ab946ed6-03c6-4bfc-b8da-e4b9d975f4d6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Vertical Wire, length 0.0191 mm",
+                            "pos": {
+                                "x": 1.39065,
+                                "y": 0.50165
+                            },
+                            "uuid": "6c38e329-afa1-4681-a924-a3ca50774dd7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 0.1143 mm",
+                            "pos": {
+                                "x": 1.39065,
+                                "y": 0.5207
+                            },
+                            "uuid": "11314996-0d01-45dc-97a6-ad0e985e3c4c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Vertical Wire, length 0.0254 mm",
+                            "pos": {
+                                "x": 1.45415,
+                                "y": 0.37465
+                            },
+                            "uuid": "47d1e298-18ab-4c90-9e44-33878a9b6739"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR01 Pin 1 [Power input, Line]",
+                            "pos": {
+                                "x": 1.45415,
+                                "y": 0.37465
+                            },
+                            "uuid": "b63c012d-e628-42ae-8073-76a8368ce704"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 0.0508 mm",
+                            "pos": {
+                                "x": 1.45415,
+                                "y": 0.40005
+                            },
+                            "uuid": "53fc26d5-8fd6-463b-b336-4fcd810c78da"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Vertical Wire, length 0.0254 mm",
+                            "pos": {
+                                "x": 1.50495,
+                                "y": 0.42545
+                            },
+                            "uuid": "4b2471be-866c-482a-b59a-2caabc59ea6c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Symbol C2 Pin 1 [Passive, Line]",
+                            "pos": {
+                                "x": 1.50495,
+                                "y": 0.42545
+                            },
+                            "uuid": "76c02fa5-7c2f-4cdc-8d8e-8c9b8b129b75"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Vertical Wire, length 0.0191 mm",
+                            "pos": {
+                                "x": 1.50495,
+                                "y": 0.50165
+                            },
+                            "uuid": "5c975443-359c-424a-aedf-1625efcd8ab4"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 0.0698 mm",
+                            "pos": {
+                                "x": 1.50495,
+                                "y": 0.5207
+                            },
+                            "uuid": "60944046-7d94-4a23-9388-c5b2b60e7226"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'TLV320AIC3204IRHBR'.",
+                    "items": [
+                        {
+                            "description": "Symbol U1 [TLV320AIC3204IRHBR]",
+                            "pos": {
+                                "x": 1.8288,
+                                "y": 0.8763
+                            },
+                            "uuid": "8026a98b-2e4c-4be2-b8cb-6b943ce01dc4"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'TLV320AIC3204IRHBR'",
+                    "items": [
+                        {
+                            "description": "Symbol U1 [TLV320AIC3204IRHBR]",
+                            "pos": {
+                                "x": 1.8288,
+                                "y": 0.8763
+                            },
+                            "uuid": "8026a98b-2e4c-4be2-b8cb-6b943ce01dc4"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Symbol C13 Pin 1 [Passive, Line]",
+                            "pos": {
+                                "x": 2.19075,
+                                "y": 0.6985
+                            },
+                            "uuid": "0afdbccf-1756-49cd-b358-38a4920cbe71"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 0.1080 mm",
+                            "pos": {
+                                "x": 2.0828,
+                                "y": 0.6985
+                            },
+                            "uuid": "55e3fb20-1ebf-4fde-bb1e-0ceb7202abba"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR04 Pin 1 [Power input, Line]",
+                            "pos": {
+                                "x": 2.26695,
+                                "y": 0.6985
+                            },
+                            "uuid": "eb7b3051-b7ed-469b-b7e5-37c88009236c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                }
+            ]
+        }
+    ],
+    "source": "codec_new.kicad_sch"
+}

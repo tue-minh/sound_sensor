@@ -1,0 +1,2897 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-22T21:28:50+0700",
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "9.0.9",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/92a3d6fa-5518-4ec1-881a-e49db38cf71d",
+            "violations": [
+                {
+                    "description": "Hierarchical label \"5v\" in root sheet cannot be connected to non-existent parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label '5v'",
+                            "pos": {
+                                "x": 0.46355,
+                                "y": 0.3556
+                            },
+                            "uuid": "818841cf-c18d-47cf-b9a9-c084538c18c2"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol U4 Pin 1 [IN, Power input, Line]",
+                            "pos": {
+                                "x": 0.56515,
+                                "y": 0.3556
+                            },
+                            "uuid": "9eafed6c-9001-47a1-9eb5-f8737e6a633c"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Hierarchical label \"3v3_analog\" in root sheet cannot be connected to non-existent parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label '3v3_analog'",
+                            "pos": {
+                                "x": 0.79375,
+                                "y": 0.3556
+                            },
+                            "uuid": "562a723c-78bd-4c9d-9f77-e7aeed6a495e"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J1 Hidden pin A9 [VBUS, Passive, Line]",
+                            "pos": {
+                                "x": 0.55245,
+                                "y": 0.8255
+                            },
+                            "uuid": "135794a1-cf0d-4ec3-bffb-354c9ca9115d"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J1 Pin A5 [CC1, Bidirectional, Line]",
+                            "pos": {
+                                "x": 0.55245,
+                                "y": 0.8763
+                            },
+                            "uuid": "2dcc60e9-f8c8-4bb0-8c21-ef22b5f82c11"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J1 Pin B5 [CC2, Bidirectional, Line]",
+                            "pos": {
+                                "x": 0.55245,
+                                "y": 0.9017
+                            },
+                            "uuid": "d30956de-89d9-4bd6-876c-c74240843b6c"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J1 Pin A7 [D-, Bidirectional, Line]",
+                            "pos": {
+                                "x": 0.55245,
+                                "y": 0.9525
+                            },
+                            "uuid": "60c331ab-b9b4-4639-a797-26192c1da775"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J1 Pin B7 [D-, Bidirectional, Line]",
+                            "pos": {
+                                "x": 0.55245,
+                                "y": 0.9779
+                            },
+                            "uuid": "b1b71901-2e61-490a-af96-07701c99ee25"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J1 Pin A6 [D+, Bidirectional, Line]",
+                            "pos": {
+                                "x": 0.55245,
+                                "y": 1.0033
+                            },
+                            "uuid": "5cbc5412-9da4-43d4-ba3c-155b2f92cd60"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J1 Pin B6 [D+, Bidirectional, Line]",
+                            "pos": {
+                                "x": 0.55245,
+                                "y": 1.0287
+                            },
+                            "uuid": "e40737aa-c0e1-4e05-9243-0fddd516b322"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 1 [+, Input, Line]",
+                            "pos": {
+                                "x": 1.31445,
+                                "y": 0.71755
+                            },
+                            "uuid": "61274ce8-2449-4e42-8fa7-d56350783004"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 1 [+, Input, Line]",
+                            "pos": {
+                                "x": 1.31445,
+                                "y": 0.71755
+                            },
+                            "uuid": "61274ce8-2449-4e42-8fa7-d56350783004"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 10 [-, Input, Line]",
+                            "pos": {
+                                "x": 1.31445,
+                                "y": 0.76835
+                            },
+                            "uuid": "b6ff22e5-e5f7-4ff2-93fc-b51c1f7c7ab1"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 10 [-, Input, Line]",
+                            "pos": {
+                                "x": 1.31445,
+                                "y": 0.76835
+                            },
+                            "uuid": "b6ff22e5-e5f7-4ff2-93fc-b51c1f7c7ab1"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 8 [EN, Input, Line]",
+                            "pos": {
+                                "x": 1.39065,
+                                "y": 0.66675
+                            },
+                            "uuid": "3d383714-0fc9-436d-aeb5-87623d7bc4a9"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 8 [EN, Input, Line]",
+                            "pos": {
+                                "x": 1.39065,
+                                "y": 0.66675
+                            },
+                            "uuid": "3d383714-0fc9-436d-aeb5-87623d7bc4a9"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Symbol U3 has input power pins in units [ C ] that are not placed.",
+                    "items": [
+                        {
+                            "description": "Symbol U3 [OPA1622]",
+                            "pos": {
+                                "x": 1.39065,
+                                "y": 0.74295
+                            },
+                            "uuid": "0a7dcc1f-1d75-4aa7-9e62-bd8bb126f0a4"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "missing_power_pin"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 9 [Output, Line]",
+                            "pos": {
+                                "x": 1.46685,
+                                "y": 0.74295
+                            },
+                            "uuid": "838dd8ff-9234-4adb-ad44-12200ca212c6"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Label not connected to anything",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'u1_reset'",
+                            "pos": {
+                                "x": 1.5748,
+                                "y": 0.6985
+                            },
+                            "uuid": "b454b8b9-6531-47af-baf7-2913a0ab3c01"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Label not connected to anything",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'u1_select'",
+                            "pos": {
+                                "x": 1.5748,
+                                "y": 0.7493
+                            },
+                            "uuid": "69e1edca-f205-41f5-aa47-9f7f2f01ab7e"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Label not connected to anything",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'u1_scl/ss'",
+                            "pos": {
+                                "x": 1.5748,
+                                "y": 0.7747
+                            },
+                            "uuid": "6c37f6cb-9432-4d15-af41-ce7bc7375bba"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Label not connected to anything",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'u1_sda/mosi'",
+                            "pos": {
+                                "x": 1.5748,
+                                "y": 0.8001
+                            },
+                            "uuid": "d714e727-125e-4769-90ed-381a26f16b39"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Label not connected to anything",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'u1_miso/mfp4'",
+                            "pos": {
+                                "x": 1.5748,
+                                "y": 0.8255
+                            },
+                            "uuid": "cf69fba1-546f-4209-b420-03d9ac10adac"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Label not connected to anything",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'u1_sck/mfp3'",
+                            "pos": {
+                                "x": 1.5748,
+                                "y": 0.8509
+                            },
+                            "uuid": "64c770f0-bd5d-4071-8c5a-a7f433626de7"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Label not connected to anything",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'u1_mfp5'",
+                            "pos": {
+                                "x": 1.5748,
+                                "y": 0.9017
+                            },
+                            "uuid": "74bf9f08-e1ff-4a8d-be19-90fa11a67ced"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Label not connected to anything",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'MIC_in_L2'",
+                            "pos": {
+                                "x": 1.5748,
+                                "y": 0.9779
+                            },
+                            "uuid": "dfde357d-160f-4251-a900-69d372ca147b"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Label not connected to anything",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'MIC_in_L3'",
+                            "pos": {
+                                "x": 1.5748,
+                                "y": 1.0033
+                            },
+                            "uuid": "e9c0a91e-d343-4977-9a4c-2775159ab97f"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Label not connected to anything",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'MIC_in_R2'",
+                            "pos": {
+                                "x": 1.5748,
+                                "y": 1.0541
+                            },
+                            "uuid": "dcd8d8c9-2425-4fbd-889b-e79667f9b344"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Label not connected to anything",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'MIC_in_R3'",
+                            "pos": {
+                                "x": 1.5748,
+                                "y": 1.0795
+                            },
+                            "uuid": "16214fc9-0b95-414f-b7da-ea423f21d527"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Label not connected to anything",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'u1_dout'",
+                            "pos": {
+                                "x": 2.0828,
+                                "y": 0.7747
+                            },
+                            "uuid": "adfeddd8-a1f8-4f9d-96d6-04c4752a2331"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Label not connected to anything",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'u1_din'",
+                            "pos": {
+                                "x": 2.0828,
+                                "y": 0.8001
+                            },
+                            "uuid": "5f64db02-8f35-460e-8c7c-9fbd5a281fd5"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Label not connected to anything",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'u1_mclk'",
+                            "pos": {
+                                "x": 2.0828,
+                                "y": 0.8509
+                            },
+                            "uuid": "6f17dae0-1f31-432c-8fe1-3cb0fb2d3fb6"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Label not connected to anything",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'u1_bclk'",
+                            "pos": {
+                                "x": 2.0828,
+                                "y": 0.8763
+                            },
+                            "uuid": "2a524e89-6ce4-4381-9838-626b6bcf0647"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Label not connected to anything",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'u1_wclk'",
+                            "pos": {
+                                "x": 2.0828,
+                                "y": 0.9017
+                            },
+                            "uuid": "97df8917-213d-4a9b-b642-b2f2100a0ca4"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 0.0381 mm",
+                            "pos": {
+                                "x": 0.46355,
+                                "y": 0.3556
+                            },
+                            "uuid": "63e6fb57-2c29-4855-831b-8b697eb30eae"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 0.0381 mm",
+                            "pos": {
+                                "x": 0.50165,
+                                "y": 0.3556
+                            },
+                            "uuid": "e8274373-6f18-4ed5-bc13-5b4bb2c36cd9"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 0.0254 mm",
+                            "pos": {
+                                "x": 0.53975,
+                                "y": 0.3556
+                            },
+                            "uuid": "788601d3-f70f-4e80-96ce-9e4de5148336"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Vertical Wire, length 0.0254 mm",
+                            "pos": {
+                                "x": 0.53975,
+                                "y": 0.381
+                            },
+                            "uuid": "97122a2e-8d0a-4c7a-8def-617d3023a00d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Vertical Wire, length 0.0254 mm",
+                            "pos": {
+                                "x": 0.50165,
+                                "y": 0.4318
+                            },
+                            "uuid": "aae804c9-812e-4d64-a234-94f09f70500f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Symbol C7 Pin 1 [Passive, Line]",
+                            "pos": {
+                                "x": 0.50165,
+                                "y": 0.4318
+                            },
+                            "uuid": "eeaa1e04-5329-44ae-99c3-65562f75d0d3"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Symbol U4 Pin 1 [IN, Power input, Line]",
+                            "pos": {
+                                "x": 0.56515,
+                                "y": 0.3556
+                            },
+                            "uuid": "9eafed6c-9001-47a1-9eb5-f8737e6a633c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 0.1397 mm",
+                            "pos": {
+                                "x": 0.50165,
+                                "y": 0.4572
+                            },
+                            "uuid": "a2f517b1-3c49-45cb-a5e6-f8a0fd4bd7a7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 0.0254 mm",
+                            "pos": {
+                                "x": 0.56515,
+                                "y": 0.381
+                            },
+                            "uuid": "030590bb-e680-46e3-ae3c-2508ea9944cf"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR03 Pin 1 [Power input, Line]",
+                            "pos": {
+                                "x": 0.64135,
+                                "y": 0.4572
+                            },
+                            "uuid": "6e294efb-92bc-4945-8287-8c9605db6e81"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 0.0508 mm",
+                            "pos": {
+                                "x": 0.76835,
+                                "y": 0.3556
+                            },
+                            "uuid": "989b4b3b-978c-46eb-bc0e-fb1d1cc932f2"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 0.0254 mm",
+                            "pos": {
+                                "x": 0.79375,
+                                "y": 0.3556
+                            },
+                            "uuid": "fb1eda98-9dd2-4e40-809b-1c5e883075b9"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Vertical Wire, length 0.0254 mm",
+                            "pos": {
+                                "x": 0.76835,
+                                "y": 0.4318
+                            },
+                            "uuid": "425cf2ab-933b-4cf9-8ac2-0133ff270864"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Symbol C8 Pin 1 [Passive, Line]",
+                            "pos": {
+                                "x": 0.76835,
+                                "y": 0.4318
+                            },
+                            "uuid": "c8f76b9c-e5ff-48ca-85a6-fba1583b1c51"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 0.1270 mm",
+                            "pos": {
+                                "x": 0.76835,
+                                "y": 0.4572
+                            },
+                            "uuid": "83231e57-1dcf-409b-9296-d783406abbea"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR012 Pin 1 [Power input, Line]",
+                            "pos": {
+                                "x": 0.32385,
+                                "y": 1.2065
+                            },
+                            "uuid": "32a1eef5-23ed-4a56-9d5d-feab70e2b83d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR013 Pin 1 [Power input, Line]",
+                            "pos": {
+                                "x": 0.40005,
+                                "y": 1.2065
+                            },
+                            "uuid": "55fb2f2f-5f9a-4c17-84ad-4fb491ffbe44"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Symbol J1 Hidden pin B1 [GND, Passive, Line]",
+                            "pos": {
+                                "x": 0.40005,
+                                "y": 1.2065
+                            },
+                            "uuid": "e80fb384-09c6-4098-976c-047301603280"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 10 [-, Input, Line]",
+                            "pos": {
+                                "x": 1.31445,
+                                "y": 0.76835
+                            },
+                            "uuid": "b6ff22e5-e5f7-4ff2-93fc-b51c1f7c7ab1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol U3 has input pins in units [ B ] that are not placed.",
+                    "items": [
+                        {
+                            "description": "Symbol U3 [OPA1622]",
+                            "pos": {
+                                "x": 1.39065,
+                                "y": 0.74295
+                            },
+                            "uuid": "0a7dcc1f-1d75-4aa7-9e62-bd8bb126f0a4"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "missing_input_pin"
+                },
+                {
+                    "description": "Symbol U3 has unplaced units [ B, C ]",
+                    "items": [
+                        {
+                            "description": "Symbol U3 [OPA1622]",
+                            "pos": {
+                                "x": 1.39065,
+                                "y": 0.74295
+                            },
+                            "uuid": "0a7dcc1f-1d75-4aa7-9e62-bd8bb126f0a4"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "missing_unit"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Symbol J3 Pin S [Passive, Line]",
+                            "pos": {
+                                "x": 0.45085,
+                                "y": 0.9779
+                            },
+                            "uuid": "76945633-9a56-4068-8f15-b2e0655b953c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 0.1016 mm",
+                            "pos": {
+                                "x": 1.08585,
+                                "y": 0.40005
+                            },
+                            "uuid": "c5659a97-91f5-4dba-a668-2f22d33106b8"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Symbol C4 Pin 1 [Passive, Line]",
+                            "pos": {
+                                "x": 1.08585,
+                                "y": 0.42545
+                            },
+                            "uuid": "78e0753f-828e-4cb9-bf32-f6afc74fc776"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Vertical Wire, length 0.0254 mm",
+                            "pos": {
+                                "x": 1.08585,
+                                "y": 0.42545
+                            },
+                            "uuid": "c0587fce-6329-4f0d-93d2-c00798bd1c8d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Vertical Wire, length 0.0698 mm",
+                            "pos": {
+                                "x": 1.08585,
+                                "y": 0.50165
+                            },
+                            "uuid": "871dffcd-9920-42a9-9ed5-3bc5c1224563"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 0.1016 mm",
+                            "pos": {
+                                "x": 1.08585,
+                                "y": 0.5715
+                            },
+                            "uuid": "0d6ec33f-e952-453e-9f77-c4e404cb2509"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 0.0571 mm",
+                            "pos": {
+                                "x": 1.0287,
+                                "y": 0.5715
+                            },
+                            "uuid": "605e94d6-4212-4a48-8ab6-db843aaa02d9"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 0.1016 mm",
+                            "pos": {
+                                "x": 1.18745,
+                                "y": 0.40005
+                            },
+                            "uuid": "9aa05b2b-5bdd-4e3d-b643-f31c7b355c46"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Vertical Wire, length 0.0254 mm",
+                            "pos": {
+                                "x": 1.18745,
+                                "y": 0.42545
+                            },
+                            "uuid": "badec0f8-7787-4cd4-822f-93ca4da25e46"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Symbol C5 Pin 1 [Passive, Line]",
+                            "pos": {
+                                "x": 1.18745,
+                                "y": 0.42545
+                            },
+                            "uuid": "dff2d884-43f3-4a57-8dd1-d319c4f8cf08"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Unconnected wire endpoint",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 0.0381 mm",
+                            "pos": {
+                                "x": 0.7112,
+                                "y": 1.0541
+                            },
+                            "uuid": "f75a4161-d1e9-4812-9153-9f09af6523b2"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "unconnected_wire_endpoint"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Vertical Wire, length 0.0698 mm",
+                            "pos": {
+                                "x": 1.18745,
+                                "y": 0.50165
+                            },
+                            "uuid": "b203fb23-6332-4096-ac0f-1362f4e3e891"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Unconnected wire endpoint",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 0.0381 mm",
+                            "pos": {
+                                "x": 0.7493,
+                                "y": 1.0795
+                            },
+                            "uuid": "299274e9-e8ed-47af-b8c8-70274909fe26"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "unconnected_wire_endpoint"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Symbol J5 Pin S [Passive, Line]",
+                            "pos": {
+                                "x": 0.45085,
+                                "y": 1.22555
+                            },
+                            "uuid": "f3d0f394-d55a-40b9-a005-bf511abe476a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 0.1016 mm",
+                            "pos": {
+                                "x": 1.18745,
+                                "y": 0.5715
+                            },
+                            "uuid": "3d7d6cca-5c14-46ce-a702-7eed851cd0a3"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Unconnected wire endpoint",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 0.2286 mm",
+                            "pos": {
+                                "x": 0.7112,
+                                "y": 1.1303
+                            },
+                            "uuid": "222e7590-a728-46ed-9d15-c253785f4247"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "unconnected_wire_endpoint"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 0.1143 mm",
+                            "pos": {
+                                "x": 1.28905,
+                                "y": 0.40005
+                            },
+                            "uuid": "4021d705-d4a0-48d7-b994-49283e2738d8"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Vertical Wire, length 0.0254 mm",
+                            "pos": {
+                                "x": 1.28905,
+                                "y": 0.42545
+                            },
+                            "uuid": "2129d073-053c-4667-b118-5a503a941d9b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Symbol C3 Pin 1 [Passive, Line]",
+                            "pos": {
+                                "x": 1.28905,
+                                "y": 0.42545
+                            },
+                            "uuid": "68ad49be-cc6b-4f08-9b24-f66b8a4c7f07"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Vertical Wire, length 0.0698 mm",
+                            "pos": {
+                                "x": 1.28905,
+                                "y": 0.5715
+                            },
+                            "uuid": "83841166-118a-4dac-af7e-0955e2d2ca00"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 0.0508 mm",
+                            "pos": {
+                                "x": 1.40335,
+                                "y": 0.40005
+                            },
+                            "uuid": "cfcca439-fd78-4737-97cd-d67ea5e30b47"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Vertical Wire, length 0.0254 mm",
+                            "pos": {
+                                "x": 1.40335,
+                                "y": 0.42545
+                            },
+                            "uuid": "49d754e5-723e-48b6-aba3-46a7468b1298"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Symbol C1 Pin 1 [Passive, Line]",
+                            "pos": {
+                                "x": 1.40335,
+                                "y": 0.42545
+                            },
+                            "uuid": "7d874a17-1cda-4434-bb10-cf68f9dd12ba"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Vertical Wire, length 0.0445 mm",
+                            "pos": {
+                                "x": 1.40335,
+                                "y": 0.50165
+                            },
+                            "uuid": "a91fcb65-72b5-40f4-80de-9503cc6d9278"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR01 Pin 1 [Power input, Line]",
+                            "pos": {
+                                "x": 1.45415,
+                                "y": 0.37465
+                            },
+                            "uuid": "b63c012d-e628-42ae-8073-76a8368ce704"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Vertical Wire, length 0.0254 mm",
+                            "pos": {
+                                "x": 1.45415,
+                                "y": 0.37465
+                            },
+                            "uuid": "e5cb8004-3e7c-4ea9-bbf6-9a77ab2cc751"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 0.1714 mm",
+                            "pos": {
+                                "x": 1.40335,
+                                "y": 0.5461
+                            },
+                            "uuid": "9f9bd029-e23a-4fc6-83cb-7bcaaeab7648"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Vertical Wire, length 0.0254 mm",
+                            "pos": {
+                                "x": 1.40335,
+                                "y": 0.5715
+                            },
+                            "uuid": "4715c7a6-92ea-4a2b-9fed-6b1d69c89e06"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 0.1714 mm",
+                            "pos": {
+                                "x": 1.5748,
+                                "y": 0.5715
+                            },
+                            "uuid": "7c6bf041-d683-4f27-8e1d-62b0d91ca9e1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 0.1143 mm",
+                            "pos": {
+                                "x": 1.40335,
+                                "y": 0.5715
+                            },
+                            "uuid": "c6aac3c3-650e-4870-8752-04e36618b039"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Vertical Wire, length 0.0191 mm",
+                            "pos": {
+                                "x": 1.40335,
+                                "y": 0.5969
+                            },
+                            "uuid": "0717232a-7eac-4339-ae18-eb9e19eb8240"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 0.1588 mm",
+                            "pos": {
+                                "x": 1.40335,
+                                "y": 0.5969
+                            },
+                            "uuid": "18fde4be-4703-465d-8b28-36b95d0d9e57"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Symbol C6 Pin 1 [Passive, Line]",
+                            "pos": {
+                                "x": 1.40335,
+                                "y": 0.61595
+                            },
+                            "uuid": "ec8e9b22-832a-4ab8-8774-ad95e601382f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Symbol J4 Pin S [Passive, Line]",
+                            "pos": {
+                                "x": 0.45085,
+                                "y": 1.46685
+                            },
+                            "uuid": "1f5ac005-9eaf-4d4e-a35b-5a2cd824cf9d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 0.0508 mm",
+                            "pos": {
+                                "x": 1.50495,
+                                "y": 0.40005
+                            },
+                            "uuid": "9bb66bd9-9091-4883-84d2-9c540916c4aa"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Vertical Wire, length 0.0254 mm",
+                            "pos": {
+                                "x": 1.50495,
+                                "y": 0.42545
+                            },
+                            "uuid": "47d61bb4-7c49-4628-8ce8-dc68a8b3cefd"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Symbol C2 Pin 1 [Passive, Line]",
+                            "pos": {
+                                "x": 1.50495,
+                                "y": 0.42545
+                            },
+                            "uuid": "76c02fa5-7c2f-4cdc-8d8e-8c9b8b129b75"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR02 Pin 1 [Power input, Line]",
+                            "pos": {
+                                "x": 1.40335,
+                                "y": 0.69215
+                            },
+                            "uuid": "0d4cf54c-91de-4ff9-a938-4b84c0b01e3f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 0.0698 mm",
+                            "pos": {
+                                "x": 1.5748,
+                                "y": 0.5207
+                            },
+                            "uuid": "cd1af54e-7109-4c47-bddb-d28fe6bb051f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Vertical Wire, length 0.0191 mm",
+                            "pos": {
+                                "x": 1.50495,
+                                "y": 0.5207
+                            },
+                            "uuid": "f1fa8f8f-2291-40b1-a778-f9c4c62429d1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol 'TLV320AIC3204IRHBR' doesn't match copy in library 'TLV320AIC3204IRHBR'",
+                    "items": [
+                        {
+                            "description": "Symbol U1 [TLV320AIC3204IRHBR]",
+                            "pos": {
+                                "x": 1.8288,
+                                "y": 0.8763
+                            },
+                            "uuid": "8026a98b-2e4c-4be2-b8cb-6b943ce01dc4"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Symbol C13 Pin 1 [Passive, Line]",
+                            "pos": {
+                                "x": 2.19075,
+                                "y": 0.6985
+                            },
+                            "uuid": "0afdbccf-1756-49cd-b358-38a4920cbe71"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 0.1080 mm",
+                            "pos": {
+                                "x": 2.0828,
+                                "y": 0.6985
+                            },
+                            "uuid": "86b3789e-ccab-4d36-815d-3638135e73bd"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR04 Pin 1 [Power input, Line]",
+                            "pos": {
+                                "x": 2.26695,
+                                "y": 0.6985
+                            },
+                            "uuid": "eb7b3051-b7ed-469b-b7e5-37c88009236c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                }
+            ]
+        },
+        {
+            "path": "/mcu/",
+            "uuid_path": "/92a3d6fa-5518-4ec1-881a-e49db38cf71d/3d02391a-5394-4175-b0ee-8056b71e5712",
+            "violations": [
+                {
+                    "description": "Hierarchical label 3v3_sys has no matching sheet pin in the parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label '3v3_sys'",
+                            "pos": {
+                                "x": 1.5621,
+                                "y": 0.3683
+                            },
+                            "uuid": "2f78c7a0-29ad-42ce-9969-3d3ce176b0fe"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "hier_label_mismatch"
+                },
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 1 [VBAT, Power input, Line]",
+                            "pos": {
+                                "x": 1.4986,
+                                "y": 0.6223
+                            },
+                            "uuid": "eade9ba9-aa61-46de-a63c-fbfdad52f2ea"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 2 [PC13, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.3716,
+                                "y": 0.8763
+                            },
+                            "uuid": "dd7f891f-79db-4e1b-a621-58149bbcffd8"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 3 [PC14, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.3716,
+                                "y": 0.9017
+                            },
+                            "uuid": "e9ab19b4-e247-40cd-8239-ab0000674a4b"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 4 [PC15, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.3716,
+                                "y": 0.9271
+                            },
+                            "uuid": "ec4481b8-077c-4a9e-a360-e5d251b3af5f"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 18 [PB0, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.3716,
+                                "y": 0.9779
+                            },
+                            "uuid": "f24f8023-a2e6-40fe-aff5-fd920ce2ee8b"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 19 [PB1, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.3716,
+                                "y": 1.0033
+                            },
+                            "uuid": "ead7efd3-364c-4b0e-a70d-fc9da7f10aeb"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 20 [PB2, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.3716,
+                                "y": 1.0287
+                            },
+                            "uuid": "5d462ce5-48b5-40cb-8244-eaebd8b7e084"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 39 [PB3, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.3716,
+                                "y": 1.0541
+                            },
+                            "uuid": "9ec6c46a-eb27-42a6-99d3-e88ac32832b6"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 40 [PB4, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.3716,
+                                "y": 1.0795
+                            },
+                            "uuid": "4d718477-0f8a-48bb-8844-8f64c799613d"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 41 [PB5, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.3716,
+                                "y": 1.1049
+                            },
+                            "uuid": "d31e69c7-6bc8-42a1-931e-f79fb8fb9316"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 42 [PB6, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.3716,
+                                "y": 1.1303
+                            },
+                            "uuid": "bdc09f1a-1a27-4e39-b65e-4db566b39c99"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 43 [PB7, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.3716,
+                                "y": 1.1557
+                            },
+                            "uuid": "902dc1ed-40ab-4573-9ec3-9d5e71fa1f8b"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 45 [PB8, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.3716,
+                                "y": 1.1811
+                            },
+                            "uuid": "e2871b80-a4ef-46c9-9efc-d83ba9ac6892"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 46 [PB9, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.3716,
+                                "y": 1.2065
+                            },
+                            "uuid": "2c68e35d-7d37-4fd4-a7a4-73f64d576f16"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 21 [PB10, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.3716,
+                                "y": 1.2319
+                            },
+                            "uuid": "e134fbb4-4189-4c57-927b-95e2116683ea"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 25 [PB12, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.3716,
+                                "y": 1.2573
+                            },
+                            "uuid": "8ff03245-863b-426f-8a25-7a4fa04278b8"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 10 [PA0, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.7272,
+                                "y": 0.6985
+                            },
+                            "uuid": "3a9e873f-706c-464d-b43b-dee7b493ae59"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 11 [PA1, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.7272,
+                                "y": 0.7239
+                            },
+                            "uuid": "0815f9e1-bc35-4a94-b92e-da92120253f7"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 26 [PB13, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.3716,
+                                "y": 1.2827
+                            },
+                            "uuid": "995d4cc3-286e-4948-b966-3a0604ca08c7"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 12 [PA2, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.7272,
+                                "y": 0.7493
+                            },
+                            "uuid": "9256a40a-42d1-42d5-8ba0-061cbe2338bf"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 13 [PA3, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.7272,
+                                "y": 0.7747
+                            },
+                            "uuid": "a7eb0d5e-cd4d-45b0-8683-0f2353cd6309"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 27 [PB14, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.3716,
+                                "y": 1.3081
+                            },
+                            "uuid": "2775b1a9-1053-4df7-85ca-45f6979d572f"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 14 [PA4, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.7272,
+                                "y": 0.8001
+                            },
+                            "uuid": "75b4e513-29e3-455e-8551-2312b2c45ff0"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 28 [PB15, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.3716,
+                                "y": 1.3335
+                            },
+                            "uuid": "e5c49039-8f98-45ff-b912-4775536b67ab"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 15 [PA5, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.7272,
+                                "y": 0.8255
+                            },
+                            "uuid": "68d3bf50-b88a-43aa-8956-e7fe52533644"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 16 [PA6, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.7272,
+                                "y": 0.8509
+                            },
+                            "uuid": "a8563963-03ed-4fab-8efa-1958ec169964"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 17 [PA7, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.7272,
+                                "y": 0.8763
+                            },
+                            "uuid": "ad15eaa4-9b57-4870-9f09-cc1c49358c8d"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 29 [PA8, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.7272,
+                                "y": 0.9017
+                            },
+                            "uuid": "d13585cb-465b-4da9-9d15-d155049d1bf8"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 30 [PA9, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.7272,
+                                "y": 0.9271
+                            },
+                            "uuid": "0cdabcdd-a98b-4403-bb15-7ff333e99039"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 31 [PA10, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.7272,
+                                "y": 0.9525
+                            },
+                            "uuid": "84e3c4cc-433e-4687-a2c1-4396a7ea3bf5"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 32 [PA11, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.7272,
+                                "y": 0.9779
+                            },
+                            "uuid": "55166ab1-144f-4af9-a925-b84d20452910"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 33 [PA12, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.7272,
+                                "y": 1.0033
+                            },
+                            "uuid": "24f94dc8-9ff0-4913-82fb-02818262a8dc"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 34 [PA13, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.7272,
+                                "y": 1.0287
+                            },
+                            "uuid": "3ec59675-834b-4db9-a584-652ea49a952d"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 37 [PA14, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.7272,
+                                "y": 1.0541
+                            },
+                            "uuid": "34d4ae93-4578-46ad-a63e-af4ffe9fe45c"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 38 [PA15, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.7272,
+                                "y": 1.0795
+                            },
+                            "uuid": "11bc685f-286d-4f08-a006-b9b623878077"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                }
+            ]
+        },
+        {
+            "path": "/codec/",
+            "uuid_path": "/92a3d6fa-5518-4ec1-881a-e49db38cf71d/9f968dbb-035b-4515-9c38-77d77b53f72f",
+            "violations": [
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J3 Pin S [Passive, Line]",
+                            "pos": {
+                                "x": 0.45085,
+                                "y": 0.9779
+                            },
+                            "uuid": "76945633-9a56-4068-8f15-b2e0655b953c"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J3 Pin R3 [Passive, Line]",
+                            "pos": {
+                                "x": 0.45085,
+                                "y": 1.0033
+                            },
+                            "uuid": "c131877a-ea1e-4254-9d1f-1e0ade50910c"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J3 Pin R2 [Passive, Line]",
+                            "pos": {
+                                "x": 0.45085,
+                                "y": 1.0287
+                            },
+                            "uuid": "48e7f1b1-8c35-4b37-b664-bc6fb3723fe3"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J3 Pin R1 [Passive, Line]",
+                            "pos": {
+                                "x": 0.45085,
+                                "y": 1.0541
+                            },
+                            "uuid": "fb6e0d61-6657-4355-a33c-29674353142f"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J3 Pin T [Passive, Line]",
+                            "pos": {
+                                "x": 0.45085,
+                                "y": 1.0795
+                            },
+                            "uuid": "6857048a-7859-40f5-b60d-f26b16e7a8be"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Hierarchical label 3v3_analog has no matching sheet pin in the parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label '3v3_analog'",
+                            "pos": {
+                                "x": 1.0287,
+                                "y": 0.5715
+                            },
+                            "uuid": "43f9ab9c-8985-4ccc-bae7-0bf99232bfb1"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "hier_label_mismatch"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J5 Pin S [Passive, Line]",
+                            "pos": {
+                                "x": 0.45085,
+                                "y": 1.22555
+                            },
+                            "uuid": "f3d0f394-d55a-40b9-a005-bf511abe476a"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Hierarchical label u1_micbias has no matching sheet pin in the parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'u1_micbias'",
+                            "pos": {
+                                "x": 0.9525,
+                                "y": 0.9144
+                            },
+                            "uuid": "7746d5df-804d-4933-a4c3-52fa70e64405"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "hier_label_mismatch"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J5 Pin R3 [Passive, Line]",
+                            "pos": {
+                                "x": 0.45085,
+                                "y": 1.25095
+                            },
+                            "uuid": "956d6ff2-6254-4a96-a240-650058e6e3e7"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J5 Pin R2 [Passive, Line]",
+                            "pos": {
+                                "x": 0.45085,
+                                "y": 1.27635
+                            },
+                            "uuid": "b286a926-3373-4423-9e42-6c059abfc8c9"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J5 Pin R1 [Passive, Line]",
+                            "pos": {
+                                "x": 0.45085,
+                                "y": 1.30175
+                            },
+                            "uuid": "7ad4939c-a9a0-423a-bb04-369875f4accc"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J5 Pin T [Passive, Line]",
+                            "pos": {
+                                "x": 0.45085,
+                                "y": 1.32715
+                            },
+                            "uuid": "a278522e-264b-4908-bc41-ccabb931721e"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR01 Pin 1 [Power input, Line]",
+                            "pos": {
+                                "x": 1.45415,
+                                "y": 0.37465
+                            },
+                            "uuid": "b63c012d-e628-42ae-8073-76a8368ce704"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J4 Pin S [Passive, Line]",
+                            "pos": {
+                                "x": 0.45085,
+                                "y": 1.46685
+                            },
+                            "uuid": "1f5ac005-9eaf-4d4e-a35b-5a2cd824cf9d"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J4 Pin R3 [Passive, Line]",
+                            "pos": {
+                                "x": 0.45085,
+                                "y": 1.49225
+                            },
+                            "uuid": "c0f4396f-e00d-4c21-bb7d-38dd4b3d3fc8"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J4 Pin R2 [Passive, Line]",
+                            "pos": {
+                                "x": 0.45085,
+                                "y": 1.51765
+                            },
+                            "uuid": "7a053bc7-4064-4f8f-8c5a-c499e945819c"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J4 Pin R1 [Passive, Line]",
+                            "pos": {
+                                "x": 0.45085,
+                                "y": 1.54305
+                            },
+                            "uuid": "8efbef97-fbc4-4fe8-9cc4-e54087a489d7"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J4 Pin T [Passive, Line]",
+                            "pos": {
+                                "x": 0.45085,
+                                "y": 1.56845
+                            },
+                            "uuid": "c19af6cc-ca5e-40a3-9daa-9fc8b2e789c6"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 24 [AVDD, Power input, Line]",
+                            "pos": {
+                                "x": 1.5748,
+                                "y": 0.5207
+                            },
+                            "uuid": "b4e01a11-a836-4d6c-9af2-62e1e25d02a0"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 29 [DVDD, Power input, Line]",
+                            "pos": {
+                                "x": 1.5748,
+                                "y": 0.5461
+                            },
+                            "uuid": "a3354729-df24-462b-82d1-79a235d42c8b"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 6 [IOVDD, Power input, Line]",
+                            "pos": {
+                                "x": 1.5748,
+                                "y": 0.5969
+                            },
+                            "uuid": "20f4d63f-d3e1-4ca3-833f-b7cdc56dea57"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Hierarchical label u1_reset has no matching sheet pin in the parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'u1_reset'",
+                            "pos": {
+                                "x": 1.5748,
+                                "y": 0.6985
+                            },
+                            "uuid": "b454b8b9-6531-47af-baf7-2913a0ab3c01"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "hier_label_mismatch"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 31 [~{RESET}, Input, Line]",
+                            "pos": {
+                                "x": 1.5748,
+                                "y": 0.6985
+                            },
+                            "uuid": "4772c979-b75b-4aba-a175-39cf2097a115"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Hierarchical label u1_select has no matching sheet pin in the parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'u1_select'",
+                            "pos": {
+                                "x": 1.5748,
+                                "y": 0.7493
+                            },
+                            "uuid": "69e1edca-f205-41f5-aa47-9f7f2f01ab7e"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "hier_label_mismatch"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 12 [SPI_SELECT, Input, Line]",
+                            "pos": {
+                                "x": 1.5748,
+                                "y": 0.7493
+                            },
+                            "uuid": "6213fc7b-da20-471f-b871-ef1d549ba249"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Hierarchical label u1_scl/ss has no matching sheet pin in the parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'u1_scl/ss'",
+                            "pos": {
+                                "x": 1.5748,
+                                "y": 0.7747
+                            },
+                            "uuid": "6c37f6cb-9432-4d15-af41-ce7bc7375bba"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "hier_label_mismatch"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 9 [SCL/~{SS}, Input, Line]",
+                            "pos": {
+                                "x": 1.5748,
+                                "y": 0.7747
+                            },
+                            "uuid": "73e2d901-d340-4737-b159-bf95cb9e1ffe"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Hierarchical label u1_sda/mosi has no matching sheet pin in the parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'u1_sda/mosi'",
+                            "pos": {
+                                "x": 1.5748,
+                                "y": 0.8001
+                            },
+                            "uuid": "d714e727-125e-4769-90ed-381a26f16b39"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "hier_label_mismatch"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 10 [SDA/MOSI, Input, Line]",
+                            "pos": {
+                                "x": 1.5748,
+                                "y": 0.8001
+                            },
+                            "uuid": "11e7209a-b1dc-45b6-9147-e844d9468ea6"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Hierarchical label u1_miso/mfp4 has no matching sheet pin in the parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'u1_miso/mfp4'",
+                            "pos": {
+                                "x": 1.5748,
+                                "y": 0.8255
+                            },
+                            "uuid": "cf69fba1-546f-4209-b420-03d9ac10adac"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "hier_label_mismatch"
+                },
+                {
+                    "description": "Hierarchical label u1_sck/mfp3 has no matching sheet pin in the parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'u1_sck/mfp3'",
+                            "pos": {
+                                "x": 1.5748,
+                                "y": 0.8509
+                            },
+                            "uuid": "64c770f0-bd5d-4071-8c5a-a7f433626de7"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "hier_label_mismatch"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 8 [SCLK/MFP3, Input, Clock]",
+                            "pos": {
+                                "x": 1.5748,
+                                "y": 0.8509
+                            },
+                            "uuid": "ba504246-17f8-484e-b2ed-1371869253b0"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Hierarchical label u1_mfp5 has no matching sheet pin in the parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'u1_mfp5'",
+                            "pos": {
+                                "x": 1.5748,
+                                "y": 0.9017
+                            },
+                            "uuid": "74bf9f08-e1ff-4a8d-be19-90fa11a67ced"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "hier_label_mismatch"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 32 [GPIO/MFP5, Input, Line]",
+                            "pos": {
+                                "x": 1.5748,
+                                "y": 0.9017
+                            },
+                            "uuid": "99761824-ec89-42f0-ab8b-8775575163e9"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Hierarchical label MIC_in_L1 has no matching sheet pin in the parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'MIC_in_L1'",
+                            "pos": {
+                                "x": 1.5748,
+                                "y": 0.9525
+                            },
+                            "uuid": "25c89605-f603-451d-ba1f-2f3efd0a57aa"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "hier_label_mismatch"
+                },
+                {
+                    "description": "Hierarchical label MIC_in_L2 has no matching sheet pin in the parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'MIC_in_L2'",
+                            "pos": {
+                                "x": 1.5748,
+                                "y": 0.9779
+                            },
+                            "uuid": "dfde357d-160f-4251-a900-69d372ca147b"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "hier_label_mismatch"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 15 [IN2_L, Input, Line]",
+                            "pos": {
+                                "x": 1.5748,
+                                "y": 0.9779
+                            },
+                            "uuid": "6d4d26c9-84eb-46d7-880c-2386c902290e"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Hierarchical label MIC_in_L3 has no matching sheet pin in the parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'MIC_in_L3'",
+                            "pos": {
+                                "x": 1.5748,
+                                "y": 1.0033
+                            },
+                            "uuid": "e9c0a91e-d343-4977-9a4c-2775159ab97f"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "hier_label_mismatch"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 20 [IN3_L, Input, Line]",
+                            "pos": {
+                                "x": 1.5748,
+                                "y": 1.0033
+                            },
+                            "uuid": "e287925f-7608-4bf0-97de-7214221a6fbd"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Hierarchical label MIC_in_R1 has no matching sheet pin in the parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'MIC_in_R1'",
+                            "pos": {
+                                "x": 1.5748,
+                                "y": 1.0287
+                            },
+                            "uuid": "707e8611-ee49-47de-a613-89ef1faea5e8"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "hier_label_mismatch"
+                },
+                {
+                    "description": "Hierarchical label MIC_in_R2 has no matching sheet pin in the parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'MIC_in_R2'",
+                            "pos": {
+                                "x": 1.5748,
+                                "y": 1.0541
+                            },
+                            "uuid": "dcd8d8c9-2425-4fbd-889b-e79667f9b344"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "hier_label_mismatch"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 16 [IN2_R, Input, Line]",
+                            "pos": {
+                                "x": 1.5748,
+                                "y": 1.0541
+                            },
+                            "uuid": "b81468b5-b217-4292-aee4-1746e13c5172"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Hierarchical label MIC_in_R3 has no matching sheet pin in the parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'MIC_in_R3'",
+                            "pos": {
+                                "x": 1.5748,
+                                "y": 1.0795
+                            },
+                            "uuid": "16214fc9-0b95-414f-b7da-ea423f21d527"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "hier_label_mismatch"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 21 [IN3_R, Input, Line]",
+                            "pos": {
+                                "x": 1.5748,
+                                "y": 1.0795
+                            },
+                            "uuid": "89b88309-42e7-47d4-9e98-c8b9f113ec91"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Hierarchical label u1_dout has no matching sheet pin in the parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'u1_dout'",
+                            "pos": {
+                                "x": 2.0828,
+                                "y": 0.7747
+                            },
+                            "uuid": "adfeddd8-a1f8-4f9d-96d6-04c4752a2331"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "hier_label_mismatch"
+                },
+                {
+                    "description": "Hierarchical label u1_din has no matching sheet pin in the parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'u1_din'",
+                            "pos": {
+                                "x": 2.0828,
+                                "y": 0.8001
+                            },
+                            "uuid": "5f64db02-8f35-460e-8c7c-9fbd5a281fd5"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "hier_label_mismatch"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 4 [DIN/MFP1, Input, Line]",
+                            "pos": {
+                                "x": 2.0828,
+                                "y": 0.8001
+                            },
+                            "uuid": "1e833347-97b1-43fa-820a-9419757e0b75"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Hierarchical label u1_mclk has no matching sheet pin in the parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'u1_mclk'",
+                            "pos": {
+                                "x": 2.0828,
+                                "y": 0.8509
+                            },
+                            "uuid": "6f17dae0-1f31-432c-8fe1-3cb0fb2d3fb6"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "hier_label_mismatch"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 1 [MCLK, Input, Clock]",
+                            "pos": {
+                                "x": 2.0828,
+                                "y": 0.8509
+                            },
+                            "uuid": "5eb630c0-74b5-45a0-b804-fe29d8a68da0"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Hierarchical label u1_bclk has no matching sheet pin in the parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'u1_bclk'",
+                            "pos": {
+                                "x": 2.0828,
+                                "y": 0.8763
+                            },
+                            "uuid": "2a524e89-6ce4-4381-9838-626b6bcf0647"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "hier_label_mismatch"
+                },
+                {
+                    "description": "Hierarchical label u1_wclk has no matching sheet pin in the parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'u1_wclk'",
+                            "pos": {
+                                "x": 2.0828,
+                                "y": 0.9017
+                            },
+                            "uuid": "97df8917-213d-4a9b-b642-b2f2100a0ca4"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "hier_label_mismatch"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 25 [HPL, Output, Line]",
+                            "pos": {
+                                "x": 2.0828,
+                                "y": 0.9525
+                            },
+                            "uuid": "d908e8f1-8cd4-4a1d-bf0a-920204d9cfd4"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 22 [LOL, Output, Line]",
+                            "pos": {
+                                "x": 2.0828,
+                                "y": 0.9779
+                            },
+                            "uuid": "c0929f71-6f81-4180-bbef-1bd46da5722c"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 23 [LOR, Output, Line]",
+                            "pos": {
+                                "x": 2.0828,
+                                "y": 1.0287
+                            },
+                            "uuid": "880805d2-3c6f-4b65-9ea3-c7bc70da1bfc"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 27 [HPR, Output, Line]",
+                            "pos": {
+                                "x": 2.0828,
+                                "y": 1.0541
+                            },
+                            "uuid": "4b81d29b-9ebe-4537-88db-7418302b5e1b"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Unconnected \"no connection\" flag",
+                    "items": [
+                        {
+                            "description": "No Connect",
+                            "pos": {
+                                "x": 0.7112,
+                                "y": 1.1049
+                            },
+                            "uuid": "ac1bd238-da06-402a-a9e5-2eae5a266828"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "no_connect_dangling"
+                }
+            ]
+        }
+    ],
+    "source": "sound_sensor.kicad_sch"
+}
