@@ -1,4 +1,4 @@
-27384598927111162
+27388172083899956
 Audio_Module
 Reverb_BTDR-1H
 Digital Reverberation Unit, http://www.belton.co.kr/inc/downfile.php?seq=17&file=pdf (footprint from http://www.uk-electronic.de/PDF/BTDR-1.pdf)
@@ -107908,6 +107908,20 @@ Varistor
 Varistor_Panasonic_VF
 Panasonic VF series varistor, 6x8mm body, 3.2mm height, https://mediap.industry.panasonic.eu/assets/imported/industrial.panasonic.com/cdbs/www-data/pdf/AWA0000/AWA0000C4.pdf
 Varistor VF
+0
+2
+2
+stm32
+QFN50P700X700X65-49N-D
+STM32F411CCU6TR-1
+Integrated Circuit
+0
+49
+49
+tue_sw
+tue_sw_smd_3x6x2.5mm
+
+
 0
 2
 2

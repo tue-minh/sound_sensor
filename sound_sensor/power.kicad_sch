@@ -144,6 +144,189 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:LED"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "LED"
+				(at 0 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Light emitting diode"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Sim.Pins" "1=K 2=A"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "LED diode"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "LED* LED_SMD:* LED_THT:*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "LED_0_1"
+				(polyline
+					(pts
+						(xy -3.048 -0.762) (xy -4.572 -2.286) (xy -3.81 -2.286) (xy -4.572 -2.286) (xy -4.572 -1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.778 -0.762) (xy -3.302 -2.286) (xy -2.54 -2.286) (xy -3.302 -2.286) (xy -3.302 -1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 0) (xy 1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -1.27) (xy -1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "LED_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:R"
 			(pin_numbers
 				(hide yes)
@@ -1198,107 +1381,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "power:PWR_FLAG"
-			(power)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "#FLG"
-				(at 0 1.905 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Value" "PWR_FLAG"
-				(at 0 3.81 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "~"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "Special symbol for telling ERC where power comes from"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "flag power"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "PWR_FLAG_0_0"
-				(pin power_out line
-					(at 0 0 90)
-					(length 0)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(symbol "PWR_FLAG_0_1"
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 	)
 	(junction
 		(at 102.235 37.465)
@@ -1373,22 +1455,10 @@
 		(uuid "8e4138a7-4808-4b35-a1f2-d893be2cdc3e")
 	)
 	(junction
-		(at 39.37 109.22)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a1bb452c-5e2c-4c53-b6bf-a5de3abde294")
-	)
-	(junction
 		(at 27.305 55.88)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d355fcb8-7fc1-4049-8d20-8f64976424b4")
-	)
-	(junction
-		(at 39.37 96.52)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e969af8a-b315-445a-b4da-c5b757595ae1")
 	)
 	(wire
 		(pts
@@ -1499,16 +1569,6 @@
 			(type default)
 		)
 		(uuid "44d2bcb1-c311-46a7-bbb6-6495d7ecfe59")
-	)
-	(wire
-		(pts
-			(xy 39.37 109.22) (xy 44.45 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4b9a9034-d19c-42c4-a996-bf66887f987b")
 	)
 	(wire
 		(pts
@@ -1872,16 +1932,6 @@
 	)
 	(wire
 		(pts
-			(xy 39.37 107.95) (xy 39.37 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e2be5d7e-8e6b-4d6c-983c-559b5504132d")
-	)
-	(wire
-		(pts
 			(xy 168.275 29.845) (xy 179.07 29.845)
 		)
 		(stroke
@@ -1922,7 +1972,7 @@
 	)
 	(wire
 		(pts
-			(xy 39.37 109.22) (xy 39.37 110.49)
+			(xy 39.37 107.95) (xy 39.37 110.49)
 		)
 		(stroke
 			(width 0)
@@ -2099,6 +2149,17 @@
 			(justify left)
 		)
 		(uuid "fc8d9c20-57ae-43d2-9a58-df166a71e586")
+	)
+	(hierarchical_label "5v"
+		(shape input)
+		(at 46.99 79.375 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "fc9d6a65-cccd-4c1d-b7a5-c5769d892edc")
 	)
 	(symbol
 		(lib_id "Transistor_FET:DMG2301L")
@@ -2314,6 +2375,75 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 50.8 79.375 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "2d19ff5a-b7f9-4123-951a-4f92a93730b8")
+		(property "Reference" "R29"
+			(at 49.149 81.788 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "550"
+			(at 49.149 79.248 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 50.8 79.375 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 50.8 79.375 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 50.8 79.375 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "ce1a9c3b-4f52-4eae-ace9-660917decff5")
+		)
+		(pin "2"
+			(uuid "deb17b3c-cd81-4c83-be48-10f30147ba83")
+		)
+		(instances
+			(project "sound_sensor"
+				(path "/92a3d6fa-5518-4ec1-881a-e49db38cf71d/802301aa-b722-40aa-bd0d-a7dcaf1cdd58"
+					(reference "R29")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 41.275 66.04 0)
 		(unit 1)
@@ -2374,6 +2504,73 @@
 			(project "sound_sensor"
 				(path "/92a3d6fa-5518-4ec1-881a-e49db38cf71d/802301aa-b722-40aa-bd0d-a7dcaf1cdd58"
 					(reference "#PWR028")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 62.23 79.375 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3ca8ef4b-7bc4-4c1c-a992-8f9cd617c8ca")
+		(property "Reference" "#PWR05"
+			(at 68.58 79.375 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 65.405 79.3749 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 62.23 79.375 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 62.23 79.375 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 62.23 79.375 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "b6bbe9b8-2a2e-46a0-8632-4ee4ba9bfd5d")
+		)
+		(instances
+			(project "sound_sensor"
+				(path "/92a3d6fa-5518-4ec1-881a-e49db38cf71d/802301aa-b722-40aa-bd0d-a7dcaf1cdd58"
+					(reference "#PWR05")
 					(unit 1)
 				)
 			)
@@ -2521,7 +2718,7 @@
 		(dnp no)
 		(uuid "5418d8bc-def5-47f2-a65a-4bb6f94d02b5")
 		(property "Reference" "R25"
-			(at 89.535 51.435 0)
+			(at 89.662 51.054 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2530,7 +2727,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 89.535 53.975 0)
+			(at 92.202 51.054 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2714,72 +2911,6 @@
 			(project "sound_sensor"
 				(path "/92a3d6fa-5518-4ec1-881a-e49db38cf71d/802301aa-b722-40aa-bd0d-a7dcaf1cdd58"
 					(reference "Q2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 27.305 23.495 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "6227747f-63c3-43f4-9e5e-920b5932c38b")
-		(property "Reference" "#FLG04"
-			(at 27.305 26.035 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 27.305 19.685 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" ""
-			(at 27.305 23.495 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 27.305 23.495 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 27.305 23.495 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "f3827c4b-fb63-4451-a886-4bbaa4333967")
-		)
-		(instances
-			(project "sound_sensor"
-				(path "/92a3d6fa-5518-4ec1-881a-e49db38cf71d/802301aa-b722-40aa-bd0d-a7dcaf1cdd58"
-					(reference "#FLG04")
 					(unit 1)
 				)
 			)
@@ -3003,6 +3134,83 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:LED")
+		(at 58.42 79.375 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "89102aad-df88-4e9a-8f3d-a913213bab64")
+		(property "Reference" "D1"
+			(at 60.0075 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LED"
+			(at 60.0075 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
+			(at 58.42 79.375 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 58.42 79.375 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 58.42 79.375 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 58.42 79.375 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "67d41e51-514a-4a2f-9af3-ff3a88738890")
+		)
+		(pin "1"
+			(uuid "8f7549bb-f699-4167-b45e-02226d66306d")
+		)
+		(instances
+			(project "sound_sensor"
+				(path "/92a3d6fa-5518-4ec1-881a-e49db38cf71d/802301aa-b722-40aa-bd0d-a7dcaf1cdd58"
+					(reference "D1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 147.955 46.355 0)
 		(unit 1)
@@ -3078,7 +3286,7 @@
 		(dnp no)
 		(uuid "9256385e-ba48-4712-9481-7b472519bb93")
 		(property "Reference" "R27"
-			(at 150.495 41.275 0)
+			(at 145.542 44.196 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3087,7 +3295,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 150.495 43.815 0)
+			(at 148.082 44.196 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3147,7 +3355,7 @@
 		(dnp no)
 		(uuid "9896e04b-5cb1-474e-966f-ceafa4669e59")
 		(property "Reference" "R28"
-			(at 150.495 74.295 0)
+			(at 145.542 77.47 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3156,7 +3364,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 150.495 76.835 0)
+			(at 148.082 77.47 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3268,72 +3476,6 @@
 			(project "sound_sensor"
 				(path "/92a3d6fa-5518-4ec1-881a-e49db38cf71d/802301aa-b722-40aa-bd0d-a7dcaf1cdd58"
 					(reference "C28")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 44.45 109.22 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "b62e4a79-cfc2-436f-93ca-c18bad63513a")
-		(property "Reference" "#FLG06"
-			(at 44.45 111.76 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 44.45 105.41 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" ""
-			(at 44.45 109.22 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 44.45 109.22 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 44.45 109.22 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "1dc51664-fc43-4cc2-a9af-74497d87dca8")
-		)
-		(instances
-			(project "sound_sensor"
-				(path "/92a3d6fa-5518-4ec1-881a-e49db38cf71d/802301aa-b722-40aa-bd0d-a7dcaf1cdd58"
-					(reference "#FLG06")
 					(unit 1)
 				)
 			)
@@ -3549,7 +3691,7 @@
 		(dnp no)
 		(uuid "c55bec48-53c9-4ec8-95cc-7d3bd6237b55")
 		(property "Reference" "R26"
-			(at 89.535 84.455 0)
+			(at 89.662 84.074 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3558,7 +3700,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 89.535 86.995 0)
+			(at 92.202 84.074 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3680,72 +3822,6 @@
 			(project "sound_sensor"
 				(path "/92a3d6fa-5518-4ec1-881a-e49db38cf71d/802301aa-b722-40aa-bd0d-a7dcaf1cdd58"
 					(reference "U4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 39.37 96.52 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "e4930975-dafe-40cb-b935-321c7ed238f1")
-		(property "Reference" "#FLG05"
-			(at 39.37 99.06 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 39.37 92.71 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" ""
-			(at 39.37 96.52 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 39.37 96.52 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 39.37 96.52 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "161549d3-49eb-4fb6-99e4-111e77d54a51")
-		)
-		(instances
-			(project "sound_sensor"
-				(path "/92a3d6fa-5518-4ec1-881a-e49db38cf71d/802301aa-b722-40aa-bd0d-a7dcaf1cdd58"
-					(reference "#FLG05")
 					(unit 1)
 				)
 			)

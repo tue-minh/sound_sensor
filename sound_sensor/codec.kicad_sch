@@ -1636,107 +1636,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "power:PWR_FLAG"
-			(power)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "#FLG"
-				(at 0 1.905 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Value" "PWR_FLAG"
-				(at 0 3.81 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "~"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "Special symbol for telling ERC where power comes from"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "flag power"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "PWR_FLAG_0_0"
-				(pin power_out line
-					(at 0 0 90)
-					(length 0)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(symbol "PWR_FLAG_0_1"
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 	)
 	(text "SineWave Generator"
 		(exclude_from_sim no)
@@ -1820,12 +1719,6 @@
 		(uuid "47370274-cd82-488e-a71d-43f9dda2efbe")
 	)
 	(junction
-		(at 50.8 92.075)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6ccf4381-85d0-4503-a42a-47e2629bb0c3")
-	)
-	(junction
 		(at 160.02 100.33)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1836,12 +1729,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "732c7123-d20e-4697-8a4b-c2d44d217f2a")
-	)
-	(junction
-		(at 158.75 57.15)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7691cbd9-894d-4db5-a7d7-a68dad1a935a")
 	)
 	(junction
 		(at 223.52 130.81)
@@ -1914,12 +1801,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ecb77335-829c-4f95-b7f8-513c0ea496db")
-	)
-	(junction
-		(at 134.62 59.69)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ed67eac1-a374-4097-b585-79001e895cfd")
 	)
 	(junction
 		(at 140.97 59.69)
@@ -2150,16 +2031,6 @@
 			(type default)
 		)
 		(uuid "0f621bfe-8625-4f92-b989-4afb78d7f89c")
-	)
-	(wire
-		(pts
-			(xy 158.75 57.15) (xy 163.83 57.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "104eabc8-aaa3-4361-a63b-99f938547716")
 	)
 	(wire
 		(pts
@@ -2783,7 +2654,7 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 57.15) (xy 158.75 57.15)
+			(xy 152.4 57.15) (xy 163.83 57.15)
 		)
 		(stroke
 			(width 0)
@@ -2983,7 +2854,7 @@
 	)
 	(wire
 		(pts
-			(xy 134.62 59.69) (xy 140.97 59.69)
+			(xy 129.54 59.69) (xy 140.97 59.69)
 		)
 		(stroke
 			(width 0)
@@ -3170,16 +3041,6 @@
 			(type default)
 		)
 		(uuid "f9d080d8-6909-406a-8f38-3005018248d0")
-	)
-	(wire
-		(pts
-			(xy 129.54 59.69) (xy 134.62 59.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f9e2da06-966a-41ac-bafc-f753802ac7fc")
 	)
 	(wire
 		(pts
@@ -3480,7 +3341,7 @@
 		(dnp no)
 		(uuid "0c892ace-b53e-45c4-9cd8-b4be36a6baae")
 		(property "Reference" "R24"
-			(at 247.015 126.365 0)
+			(at 252.73 123.19 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3489,7 +3350,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 247.015 123.825 0)
+			(at 250.19 123.19 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3684,7 +3545,7 @@
 		(dnp no)
 		(uuid "10234457-1763-438b-a686-7d9878ccdb21")
 		(property "Reference" "R23"
-			(at 247.015 111.125 0)
+			(at 252.73 108.204 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3693,7 +3554,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 247.015 108.585 0)
+			(at 250.19 108.204 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3770,7 +3631,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
 			(at 50.8 95.885 0)
 			(effects
 				(font
@@ -3822,7 +3683,7 @@
 		(dnp no)
 		(uuid "2dc98411-c90a-42f5-8908-8311e51e37c0")
 		(property "Reference" "R16"
-			(at 158.75 75.946 90)
+			(at 158.75 77.978 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3830,7 +3691,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 158.75 77.47 90)
+			(at 158.75 80.01 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4104,7 +3965,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x5.4"
+		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-3216-10_Kemet-I_HandSolder"
 			(at 238.76 106.045 0)
 			(effects
 				(font
@@ -4223,7 +4084,7 @@
 		(dnp no)
 		(uuid "4073f5bd-ad60-4256-b3f4-44afc29ee0f2")
 		(property "Reference" "R11"
-			(at 95.885 80.01 0)
+			(at 96.52 79.248 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4232,7 +4093,7 @@
 			)
 		)
 		(property "Value" "4.7k"
-			(at 95.885 82.55 0)
+			(at 99.06 79.248 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4443,7 +4304,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
 			(at 230.505 88.9 0)
 			(effects
 				(font
@@ -4510,7 +4371,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
 			(at 230.505 81.28 0)
 			(effects
 				(font
@@ -4698,7 +4559,7 @@
 		(dnp no)
 		(uuid "64330cd7-0af8-4eb5-b405-9d406b5cd662")
 		(property "Reference" "R13"
-			(at 141.605 69.85 0)
+			(at 142.24 69.342 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4707,7 +4568,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 141.605 72.39 0)
+			(at 144.78 69.342 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4974,7 +4835,7 @@
 		(dnp no)
 		(uuid "7b4d9fb8-63ce-4f90-a4fc-4e0b14d5281d")
 		(property "Reference" "R12"
-			(at 118.745 77.47 0)
+			(at 119.38 76.708 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4983,7 +4844,7 @@
 			)
 		)
 		(property "Value" "4.7k"
-			(at 118.745 80.01 0)
+			(at 121.92 76.708 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5419,72 +5280,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 158.75 57.15 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "80bfb42f-372c-424f-9bd8-7137dcf5c95a")
-		(property "Reference" "#FLG03"
-			(at 158.75 59.69 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 158.75 53.34 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" ""
-			(at 158.75 57.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 158.75 57.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 158.75 57.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "87b8ea91-2787-4325-99f7-728926c6a090")
-		)
-		(instances
-			(project "sound_sensor"
-				(path "/92a3d6fa-5518-4ec1-881a-e49db38cf71d/9f968dbb-035b-4515-9c38-77d77b53f72f"
-					(reference "#FLG03")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Connector_Audio:AudioJack4")
 		(at 118.745 163.83 0)
 		(unit 1)
@@ -5584,7 +5379,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x5.4"
+		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-3216-10_Kemet-I_HandSolder"
 			(at 238.76 121.285 0)
 			(effects
 				(font
@@ -5621,72 +5416,6 @@
 			(project "sound_sensor"
 				(path "/92a3d6fa-5518-4ec1-881a-e49db38cf71d/9f968dbb-035b-4515-9c38-77d77b53f72f"
 					(reference "C24")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 134.62 59.69 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "9a28e9ce-ce8a-4061-a0cc-5ba3ea94a358")
-		(property "Reference" "#FLG02"
-			(at 134.62 62.23 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 134.62 55.88 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" ""
-			(at 134.62 59.69 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 134.62 59.69 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 134.62 59.69 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "d535be7e-7360-4469-9dc4-163de16f76f4")
-		)
-		(instances
-			(project "sound_sensor"
-				(path "/92a3d6fa-5518-4ec1-881a-e49db38cf71d/9f968dbb-035b-4515-9c38-77d77b53f72f"
-					(reference "#FLG02")
 					(unit 1)
 				)
 			)
@@ -5849,7 +5578,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
 			(at 230.505 92.71 0)
 			(effects
 				(font
@@ -6097,71 +5826,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 50.8 92.075 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "c5dfb216-e148-4997-9d40-68fb1e23ada5")
-		(property "Reference" "#FLG01"
-			(at 50.8 94.615 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 50.8 88.265 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 50.8 92.075 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 50.8 92.075 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 50.8 92.075 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "f85709de-a6d6-4d34-92f6-f0762ccaffb4")
-		)
-		(instances
-			(project "sound_sensor"
-				(path "/92a3d6fa-5518-4ec1-881a-e49db38cf71d/9f968dbb-035b-4515-9c38-77d77b53f72f"
-					(reference "#FLG01")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 230.505 96.52 90)
 		(unit 1)
@@ -6186,7 +5850,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
 			(at 230.505 96.52 0)
 			(effects
 				(font
@@ -6650,7 +6314,7 @@
 			)
 		)
 		(property "Value" "220R"
-			(at 222.504 69.342 90)
+			(at 224.79 69.342 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6927,7 +6591,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
 			(at 230.505 85.09 0)
 			(effects
 				(font
