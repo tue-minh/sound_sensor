@@ -1,0 +1,53 @@
+{
+  "sessions": {
+    "11_jst_sh_functional_connectors": {
+      "session_name": "11_jst_sh_functional_connectors",
+      "created_at": "2026-12-29T06:01:33.773Z",
+      "updated_at": "2026-12-29T06:07:26.372Z",
+      "runs": [
+        {
+          "timestamp": "2026-12-29T06:01:33.773Z",
+          "provider": "claude",
+          "model": "sonnet",
+          "effort": "high",
+          "status": "error",
+          "exit_code": 1,
+          "elapsed_sec": 1.65,
+          "resumed": false
+        },
+        {
+          "timestamp": "2026-12-29T06:07:08.139Z",
+          "provider": "claude",
+          "model": "sonnet",
+          "effort": "high",
+          "status": "success",
+          "exit_code": 0,
+          "elapsed_sec": 321.46,
+          "resumed": false
+        },
+        {
+          "timestamp": "2026-12-29T06:07:26.372Z",
+          "provider": "cmdc",
+          "model": "reflection/beam-contributor:free",
+          "effort": "high",
+          "status": "STALLED",
+          "exit_code": 1,
+          "elapsed_sec": 106.43,
+          "resumed": false
+        }
+      ],
+      "claude": {
+        "session_id": "d97c74ca-bb9c-4fb3-b422-5b947cfcd885",
+        "last_model": "sonnet",
+        "last_status": "success",
+        "updated_at": "2026-12-29T06:07:08.139Z"
+      },
+      "cmdc": {
+        "session_id": "05515ef6-c914-4103-94a0-2283a43f1da1",
+        "last_model": "reflection/beam-contributor:free",
+        "last_status": "STALLED",
+        "updated_at": "2026-12-29T06:07:26.372Z"
+      }
+    }
+  }
+}
