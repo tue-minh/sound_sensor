@@ -5170,6 +5170,16 @@
 	)
 	(wire
 		(pts
+			(xy 223.52 30.48) (xy 218.44 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0065b1f4-d2e8-4740-9543-a7dbb189cf50")
+	)
+	(wire
+		(pts
 			(xy 50.165 32.385) (xy 50.165 26.67)
 		)
 		(stroke
@@ -5197,6 +5207,16 @@
 			(type default)
 		)
 		(uuid "10e44aef-d436-45f0-bca8-0dc28910f9a1")
+	)
+	(wire
+		(pts
+			(xy 223.52 83.82) (xy 218.44 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "110abb39-011a-4d82-8704-d3f8be0b48c1")
 	)
 	(wire
 		(pts
@@ -5260,7 +5280,17 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 70.485) (xy 177.8 73.66)
+			(xy 261.62 35.56) (xy 256.54 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1b1ff4e0-3192-481e-91db-cb7ed5be71fd")
+	)
+	(wire
+		(pts
+			(xy 182.245 71.12) (xy 182.245 74.295)
 		)
 		(stroke
 			(width 0)
@@ -5297,6 +5327,16 @@
 			(type default)
 		)
 		(uuid "1df336bd-437c-46d6-8a8b-15b135325125")
+	)
+	(wire
+		(pts
+			(xy 261.62 91.44) (xy 256.54 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1fbe32f5-86be-4b9d-a800-ad70a58050d4")
 	)
 	(wire
 		(pts
@@ -5380,6 +5420,16 @@
 	)
 	(wire
 		(pts
+			(xy 261.62 38.1) (xy 256.54 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "32474ad5-ccf8-4036-b087-d304b1822a9a")
+	)
+	(wire
+		(pts
 			(xy 31.75 118.11) (xy 38.735 118.11)
 		)
 		(stroke
@@ -5390,6 +5440,26 @@
 	)
 	(wire
 		(pts
+			(xy 266.7 48.26) (xy 266.7 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "357bb242-281d-437f-9b97-f1a15c35bc37")
+	)
+	(wire
+		(pts
+			(xy 223.52 35.56) (xy 218.44 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3723dee0-866c-4c92-95e3-e9e7e672fae4")
+	)
+	(wire
+		(pts
 			(xy 27.305 55.245) (xy 21.59 55.245)
 		)
 		(stroke
@@ -5397,6 +5467,16 @@
 			(type default)
 		)
 		(uuid "37bf6325-ace1-48b8-bc1d-51e2f0de5824")
+	)
+	(wire
+		(pts
+			(xy 261.62 43.18) (xy 256.54 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3915fe11-13a1-4c0a-a593-3f2c73f83a6d")
 	)
 	(wire
 		(pts
@@ -5420,6 +5500,16 @@
 	)
 	(wire
 		(pts
+			(xy 266.7 99.06) (xy 266.7 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "433eca16-c81f-458f-9ea6-d411e26f91e1")
+	)
+	(wire
+		(pts
 			(xy 73.025 52.705) (xy 80.645 52.705)
 		)
 		(stroke
@@ -5430,13 +5520,43 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 21.59) (xy 173.99 21.59)
+			(xy 223.52 93.98) (xy 218.44 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "463c428b-dacd-40d6-889f-edd9e96c1dc7")
+	)
+	(wire
+		(pts
+			(xy 228.6 99.06) (xy 228.6 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "46419136-b25f-4a74-a50c-b1b6d855ad1a")
+	)
+	(wire
+		(pts
+			(xy 222.885 138.43) (xy 224.155 138.43)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "4951cde6-f836-4240-97bf-035d0860ec91")
+	)
+	(wire
+		(pts
+			(xy 223.52 40.64) (xy 218.44 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4cab3031-5aa5-4148-a6a4-b4af1dfd98ed")
 	)
 	(wire
 		(pts
@@ -5540,7 +5660,7 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 89.535) (xy 177.8 86.36)
+			(xy 182.245 90.17) (xy 182.245 86.995)
 		)
 		(stroke
 			(width 0)
@@ -5550,7 +5670,7 @@
 	)
 	(wire
 		(pts
-			(xy 164.465 26.67) (xy 173.99 26.67)
+			(xy 214.63 143.51) (xy 224.155 143.51)
 		)
 		(stroke
 			(width 0)
@@ -5587,6 +5707,16 @@
 			(type default)
 		)
 		(uuid "6a628807-cfc7-4107-b994-7a99df4c7ec1")
+	)
+	(wire
+		(pts
+			(xy 223.52 86.36) (xy 218.44 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a776727-3e68-47a4-a94f-feab0be2fd2c")
 	)
 	(wire
 		(pts
@@ -5760,7 +5890,7 @@
 	)
 	(wire
 		(pts
-			(xy 164.465 24.13) (xy 173.99 24.13)
+			(xy 214.63 140.97) (xy 224.155 140.97)
 		)
 		(stroke
 			(width 0)
@@ -5777,6 +5907,16 @@
 			(type default)
 		)
 		(uuid "8c7f98f4-74d3-47cd-b699-47dac29b53c7")
+	)
+	(wire
+		(pts
+			(xy 223.52 88.9) (xy 218.44 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "903f92fa-cbfc-4f05-b038-b8271003d9a6")
 	)
 	(wire
 		(pts
@@ -5870,6 +6010,16 @@
 	)
 	(wire
 		(pts
+			(xy 228.6 50.8) (xy 228.6 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9bb68def-9435-45c1-8a4f-46a5e7b7e003")
+	)
+	(wire
+		(pts
 			(xy 92.075 89.535) (xy 92.075 86.36)
 		)
 		(stroke
@@ -5950,7 +6100,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 19.05) (xy 172.72 21.59)
+			(xy 222.885 135.89) (xy 222.885 138.43)
 		)
 		(stroke
 			(width 0)
@@ -5967,6 +6117,16 @@
 			(type default)
 		)
 		(uuid "ab2d0335-4b95-48cb-918b-b4ceaaa40994")
+	)
+	(wire
+		(pts
+			(xy 223.52 33.02) (xy 218.44 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ad82d2e4-74ef-4851-bb2e-94e4f3209e35")
 	)
 	(wire
 		(pts
@@ -6077,6 +6237,16 @@
 			(type default)
 		)
 		(uuid "b6c98fae-79a8-404e-a2e7-e237719424d1")
+	)
+	(wire
+		(pts
+			(xy 261.62 86.36) (xy 256.54 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b9910955-0aac-4f34-a61d-7222116e319c")
 	)
 	(wire
 		(pts
@@ -6200,6 +6370,16 @@
 	)
 	(wire
 		(pts
+			(xy 223.52 45.72) (xy 218.44 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c518ccb1-04eb-4b01-a782-9fd0e66e24ed")
+	)
+	(wire
+		(pts
 			(xy 52.705 95.885) (xy 52.705 103.505)
 		)
 		(stroke
@@ -6240,7 +6420,7 @@
 	)
 	(wire
 		(pts
-			(xy 165.1 70.485) (xy 165.1 73.66)
+			(xy 169.545 71.12) (xy 169.545 74.295)
 		)
 		(stroke
 			(width 0)
@@ -6300,6 +6480,26 @@
 	)
 	(wire
 		(pts
+			(xy 261.62 40.64) (xy 256.54 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d487ed7c-cbd3-4056-91bd-3f11be369614")
+	)
+	(wire
+		(pts
+			(xy 223.52 38.1) (xy 218.44 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d5aa5ef8-cd66-4e62-a729-9bd82ec2563b")
+	)
+	(wire
+		(pts
 			(xy 45.085 26.67) (xy 45.085 32.385)
 		)
 		(stroke
@@ -6330,6 +6530,16 @@
 	)
 	(wire
 		(pts
+			(xy 223.52 43.18) (xy 218.44 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e066112b-edd0-4c57-922b-233cb26315d4")
+	)
+	(wire
+		(pts
 			(xy 83.82 22.225) (xy 82.55 22.225)
 		)
 		(stroke
@@ -6350,6 +6560,16 @@
 	)
 	(wire
 		(pts
+			(xy 261.62 88.9) (xy 256.54 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e4f06ba0-4c3d-42b8-a53c-596ac5b79bc8")
+	)
+	(wire
+		(pts
 			(xy 107.315 97.155) (xy 107.315 102.235)
 		)
 		(stroke
@@ -6367,6 +6587,36 @@
 			(type default)
 		)
 		(uuid "e8ffac68-2760-4cbe-9b35-3b2481831aee")
+	)
+	(wire
+		(pts
+			(xy 223.52 91.44) (xy 218.44 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e92cdd6e-06a4-40a2-88e0-840a08a59787")
+	)
+	(wire
+		(pts
+			(xy 261.62 83.82) (xy 256.54 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e9e534ba-c709-4189-89bb-c25b2722552d")
+	)
+	(wire
+		(pts
+			(xy 261.62 93.98) (xy 256.54 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb7e93cf-9722-4fa8-b3c7-0a6408f333cd")
 	)
 	(wire
 		(pts
@@ -6450,7 +6700,7 @@
 	)
 	(wire
 		(pts
-			(xy 171.45 19.05) (xy 172.72 19.05)
+			(xy 221.615 135.89) (xy 222.885 135.89)
 		)
 		(stroke
 			(width 0)
@@ -6568,6 +6818,16 @@
 		)
 		(uuid "11caeaa7-ed80-4ad0-b627-5b50aa588c3c")
 	)
+	(label "PA7"
+		(at 218.44 38.1 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "11e1e489-2001-4624-a8f5-44d063a34936")
+	)
 	(label "PA5"
 		(at 169.545 58.42 180)
 		(effects
@@ -6598,8 +6858,18 @@
 		)
 		(uuid "214806a2-7cb3-49a4-a221-0cbac90174b9")
 	)
+	(label "PB10"
+		(at 256.54 43.18 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "247091ad-2b60-47a9-b900-0273c2fe5eaa")
+	)
 	(label "PB8"
-		(at 165.1 78.74 180)
+		(at 169.545 79.375 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6649,7 +6919,7 @@
 		(uuid "3d7d5d3e-9a65-417d-93c8-d2eddee8d2e7")
 	)
 	(label "SWD_CLK"
-		(at 164.465 24.13 0)
+		(at 214.63 140.97 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6699,7 +6969,7 @@
 		(uuid "4d2b7fcb-a7cd-4e6a-9620-39034cfbe142")
 	)
 	(label "PA9"
-		(at 177.8 78.74 0)
+		(at 182.245 79.375 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6707,6 +6977,16 @@
 			(justify left bottom)
 		)
 		(uuid "4db7435b-a0b5-4b8d-ae80-5b771de2c434")
+	)
+	(label "PA3"
+		(at 218.44 43.18 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "557884e9-5849-44b8-9be0-5e8cdf7a54c7")
 	)
 	(label "PB10"
 		(at 182.245 60.96 0)
@@ -6768,6 +7048,16 @@
 		)
 		(uuid "6656191a-f0a2-4119-b739-8b0a9a769eee")
 	)
+	(label "PA9"
+		(at 218.44 88.9 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "66d85064-b900-4a2a-aea7-acaaca15c69f")
+	)
 	(label "BOOT1"
 		(at 27.305 83.82 180)
 		(effects
@@ -6787,6 +7077,36 @@
 			(justify right bottom)
 		)
 		(uuid "6c29fa3b-1786-45a3-be1d-5ffbaea84308")
+	)
+	(label "PA4"
+		(at 218.44 40.64 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "6e682da7-e885-40d9-9aac-4453e3206fe4")
+	)
+	(label "PB3"
+		(at 256.54 40.64 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "72331fdd-682f-4d00-9450-798343c2d39f")
+	)
+	(label "PA8"
+		(at 218.44 93.98 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "72fbf992-3fd1-4ce9-8c97-4094717fddd6")
 	)
 	(label "PA2"
 		(at 21.59 78.105 180)
@@ -6839,7 +7159,7 @@
 		(uuid "8736d9b1-88aa-4a58-bb69-9e61f6edb0d6")
 	)
 	(label "PB4"
-		(at 165.1 83.82 180)
+		(at 169.545 84.455 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6857,6 +7177,16 @@
 			(justify left bottom)
 		)
 		(uuid "8b9066c1-539b-4a53-bf2d-aae194b155eb")
+	)
+	(label "PA2"
+		(at 256.54 93.98 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "8ee2b236-1d14-463b-9aab-657564485b68")
 	)
 	(label "PA4"
 		(at 182.245 55.88 0)
@@ -6878,6 +7208,16 @@
 		)
 		(uuid "99f33ac4-1897-46e1-918b-3f0341c4aec6")
 	)
+	(label "PB0"
+		(at 218.44 45.72 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a0474ecd-d65c-4168-bafb-6cf8f76212bf")
+	)
 	(label "PC13"
 		(at 21.59 52.705 180)
 		(effects
@@ -6889,7 +7229,7 @@
 		(uuid "a07bdc43-75b0-45b7-969b-1a5a2175c5c2")
 	)
 	(label "PA15"
-		(at 177.8 83.82 0)
+		(at 182.245 84.455 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6899,7 +7239,7 @@
 		(uuid "a64fe6c2-590f-4e77-a7cc-e3513805447d")
 	)
 	(label "SWD_IO"
-		(at 164.465 26.67 0)
+		(at 214.63 143.51 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6928,8 +7268,18 @@
 		)
 		(uuid "ae14dba8-bc02-492a-8c20-07dda3c15895")
 	)
+	(label "PA10"
+		(at 218.44 91.44 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "ae2a3396-c7bd-43ad-8f50-e5b05f70b564")
+	)
 	(label "PB9"
-		(at 165.1 76.2 180)
+		(at 169.545 76.835 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6939,7 +7289,7 @@
 		(uuid "b0218afa-8031-4d3f-983c-6a7da08288e3")
 	)
 	(label "PB5"
-		(at 165.1 81.28 180)
+		(at 169.545 81.915 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6969,7 +7319,7 @@
 		(uuid "be598a31-22cc-4ea9-942a-85ac0c6134f3")
 	)
 	(label "PA8"
-		(at 177.8 81.28 0)
+		(at 182.245 81.915 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7028,6 +7378,16 @@
 		)
 		(uuid "d0146a26-8c65-4216-9b7a-5aa86e10a4d4")
 	)
+	(label "PA0"
+		(at 256.54 88.9 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d074b480-d5c7-4470-b4a0-e97ae416677d")
+	)
 	(label "PB4"
 		(at 125.095 78.74 180)
 		(effects
@@ -7049,7 +7409,7 @@
 		(uuid "dea8cb2b-7d19-48be-8539-b727a0fd1eb3")
 	)
 	(label "PA10"
-		(at 177.8 76.2 0)
+		(at 182.245 76.835 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7089,7 +7449,7 @@
 		(uuid "ea771200-5247-44fb-9993-afbbd672129e")
 	)
 	(label "PB3"
-		(at 165.1 86.36 180)
+		(at 169.545 86.995 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7117,6 +7477,16 @@
 			(justify right bottom)
 		)
 		(uuid "ef03d5c1-fa2c-4156-971b-a3f6c377dd7c")
+	)
+	(label "PA1"
+		(at 256.54 91.44 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "ef96ec42-c1d2-449f-b7bd-efe75c9461b8")
 	)
 	(label "PB5"
 		(at 125.095 83.82 180)
@@ -7158,6 +7528,16 @@
 		)
 		(uuid "fb98d643-0934-4a7d-a50a-485980f5a2a0")
 	)
+	(label "PA5"
+		(at 218.44 35.56 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "fe79bd67-ef11-47e9-b451-c818d0743c26")
+	)
 	(hierarchical_label "u1_bclk"
 		(shape bidirectional)
 		(at 80.645 75.565 0)
@@ -7179,6 +7559,17 @@
 			(justify right)
 		)
 		(uuid "1e33d360-0767-4026-9c67-6522b581c2a5")
+	)
+	(hierarchical_label "3v3_sys"
+		(shape input)
+		(at 218.44 30.48 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "23a03c5f-dc89-4f7b-b2c4-f51300b6a042")
 	)
 	(hierarchical_label "3v3_sys"
 		(shape input)
@@ -7259,7 +7650,7 @@
 	)
 	(hierarchical_label "3v3_sys"
 		(shape input)
-		(at 165.1 70.485 180)
+		(at 169.545 71.12 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7267,6 +7658,17 @@
 			(justify right)
 		)
 		(uuid "6a3261b5-0aba-4767-8e5d-5b72ae0c8fa1")
+	)
+	(hierarchical_label "3v3_sys"
+		(shape input)
+		(at 256.54 83.82 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6a3b5525-1dad-4f57-85ee-ecde44a16412")
 	)
 	(hierarchical_label "3v3_sys"
 		(shape input)
@@ -7292,7 +7694,7 @@
 	)
 	(hierarchical_label "3v3_swd"
 		(shape bidirectional)
-		(at 171.45 19.05 180)
+		(at 224.155 146.05 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7311,6 +7713,17 @@
 			(justify left bottom)
 		)
 		(uuid "a7442364-e324-4732-8ad5-7f2282a49e7c")
+	)
+	(hierarchical_label "3v3_sys"
+		(shape input)
+		(at 218.44 83.82 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b4b6a958-e667-4591-b4a8-b4d17a6d6544")
 	)
 	(hierarchical_label "u1_mclk"
 		(shape bidirectional)
@@ -7400,6 +7813,17 @@
 		)
 		(uuid "f0daed40-2ebf-4649-a77c-3b7f2c24d462")
 	)
+	(hierarchical_label "3v3_sys"
+		(shape input)
+		(at 256.54 38.1 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ffd22709-61d3-4525-aa5b-eaa8a4093237")
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 107.315 93.345 0)
@@ -7468,17 +7892,16 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x04")
-		(at 179.07 24.13 0)
+		(lib_id "Connector_Generic_MountingPin:Conn_01x04_MountingPin")
+		(at 229.235 140.97 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "0761923d-1260-41ab-b503-12593d83cd14")
 		(property "Reference" "J5"
-			(at 179.07 19.05 0)
+			(at 229.235 135.89 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7486,15 +7909,15 @@
 			)
 		)
 		(property "Value" "SWD"
-			(at 179.07 31.75 0)
+			(at 231.775 140.97 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
-			(at 179.07 24.13 0)
+		(property "Footprint" "Connector_JST:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal"
+			(at 229.235 140.97 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7503,7 +7926,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 179.07 24.13 0)
+			(at 229.235 140.97 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7512,7 +7935,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 179.07 24.13 0)
+			(at 229.235 140.97 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7531,6 +7954,9 @@
 		)
 		(pin "4"
 			(uuid "74a63c64-2925-40eb-a1f5-38b727e2cf8e")
+		)
+		(pin "MP"
+			(uuid "be91033a-85e0-4716-8ffa-345321946ba0")
 		)
 		(instances
 			(project "sound_sensor"
@@ -7675,6 +8101,157 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector_Generic_MountingPin:Conn_01x07_MountingPin")
+		(at 228.6 38.1 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "0c0cf91e-8c2d-4e88-99d6-65b82ef1a821")
+		(property "Reference" "J9"
+			(at 228.6 27.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LCD_SPI"
+			(at 230.886 38.1 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_JST:JST_SH_SM07B-SRSS-TB_1x07-1MP_P1.00mm_Horizontal"
+			(at 228.6 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 228.6 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x07, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 228.6 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "f67e5b90-a874-417e-9738-44b59e53cba8")
+		)
+		(pin "2"
+			(uuid "001216cf-36f8-4c71-a698-954543bd8287")
+		)
+		(pin "3"
+			(uuid "57b6797d-0a84-418c-a26b-a7a196ce2220")
+		)
+		(pin "4"
+			(uuid "ad690456-8553-4da5-8329-643f992f0637")
+		)
+		(pin "5"
+			(uuid "13bccdce-cd76-4353-b10c-82712bff8703")
+		)
+		(pin "6"
+			(uuid "13dcf21b-7b9a-4738-8e7b-775f24fa0fae")
+		)
+		(pin "7"
+			(uuid "27d1796c-dfd1-4f77-bff0-278e36bdbbfd")
+		)
+		(pin "MP"
+			(uuid "02b12816-cc96-48a0-9a20-631f0889166e")
+		)
+		(instances
+			(project "sound_sensor"
+				(path "/92a3d6fa-5518-4ec1-881a-e49db38cf71d/3d02391a-5394-4175-b0ee-8056b71e5712"
+					(reference "J9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 256.54 86.36 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "15ac0ae5-e0b4-4e16-9567-747cccd0c448")
+		(property "Reference" "#PWR100"
+			(at 251.46 87.63 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 251.46 86.36 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 256.54 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 256.54 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 256.54 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "f213cb18-e0fa-446c-9049-b22a18359534")
+		)
+		(instances
+			(project "sound_sensor"
+				(path "/92a3d6fa-5518-4ec1-881a-e49db38cf71d/3d02391a-5394-4175-b0ee-8056b71e5712"
+					(reference "#PWR100")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 23.495 25.4 0)
 		(unit 1)
@@ -7742,7 +8319,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 177.8 70.485 90)
+		(at 182.245 71.12 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -7751,7 +8328,7 @@
 		(fields_autoplaced yes)
 		(uuid "294a3021-a38f-4673-942f-805d48009a2d")
 		(property "Reference" "#PWR013"
-			(at 184.15 70.485 0)
+			(at 188.595 71.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7760,7 +8337,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 180.975 70.4849 90)
+			(at 185.42 71.1199 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7769,7 +8346,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 177.8 70.485 0)
+			(at 182.245 71.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7778,7 +8355,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 177.8 70.485 0)
+			(at 182.245 71.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7787,7 +8364,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 177.8 70.485 0)
+			(at 182.245 71.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7937,6 +8514,72 @@
 			(project "sound_sensor"
 				(path "/92a3d6fa-5518-4ec1-881a-e49db38cf71d/3d02391a-5394-4175-b0ee-8056b71e5712"
 					(reference "R8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 256.54 35.56 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "36378f1d-67f2-4e43-88c7-ac64f7189106")
+		(property "Reference" "#PWR098"
+			(at 251.46 36.83 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 251.46 35.56 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 256.54 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 256.54 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 256.54 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "509653a4-727a-4928-8380-1d969b94bf17")
+		)
+		(instances
+			(project "sound_sensor"
+				(path "/92a3d6fa-5518-4ec1-881a-e49db38cf71d/3d02391a-5394-4175-b0ee-8056b71e5712"
+					(reference "#PWR098")
 					(unit 1)
 				)
 			)
@@ -8220,6 +8863,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector_Generic_MountingPin:Conn_01x05_MountingPin")
+		(at 266.7 88.9 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "3f291882-3f7f-47ae-a717-bb690baa0094")
+		(property "Reference" "J12"
+			(at 266.7 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GPIO_TIM"
+			(at 268.986 88.9 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_JST:JST_SH_SM05B-SRSS-TB_1x05-1MP_P1.00mm_Horizontal"
+			(at 266.7 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 266.7 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 266.7 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "73fa4646-1bec-4de5-9daf-a065b9918118")
+		)
+		(pin "2"
+			(uuid "e03c4e07-9bf8-43da-b6d4-7c47d92f7a9a")
+		)
+		(pin "3"
+			(uuid "b119eea4-e1fc-4407-bedb-2864e6cfcf54")
+		)
+		(pin "4"
+			(uuid "3c592abe-7b49-492a-ad1a-1f86f8291148")
+		)
+		(pin "5"
+			(uuid "9ac1a218-e46f-4756-8599-35897b26912e")
+		)
+		(pin "MP"
+			(uuid "27e35a7d-5b7b-4d96-9246-aa9879b27ced")
+		)
+		(instances
+			(project "sound_sensor"
+				(path "/92a3d6fa-5518-4ec1-881a-e49db38cf71d/3d02391a-5394-4175-b0ee-8056b71e5712"
+					(reference "J12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 121.285 81.28 270)
 		(unit 1)
@@ -8280,6 +9002,138 @@
 			(project "sound_sensor"
 				(path "/92a3d6fa-5518-4ec1-881a-e49db38cf71d/3d02391a-5394-4175-b0ee-8056b71e5712"
 					(reference "#PWR092")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 228.6 55.88 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "443e0b55-1f78-4f3d-b5b3-a32100779853")
+		(property "Reference" "#PWR095"
+			(at 228.6 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 228.6 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 228.6 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 228.6 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 228.6 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "3d2c2789-bc1f-43bf-9c79-6237520c05a7")
+		)
+		(instances
+			(project "sound_sensor"
+				(path "/92a3d6fa-5518-4ec1-881a-e49db38cf71d/3d02391a-5394-4175-b0ee-8056b71e5712"
+					(reference "#PWR095")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 266.7 104.14 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "45e688f7-3e8e-49ba-b4b3-c646ab73780f")
+		(property "Reference" "#PWR101"
+			(at 266.7 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 266.7 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 266.7 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 266.7 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 266.7 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "f8d85de9-bdb9-4767-aed1-569cbf372c91")
+		)
+		(instances
+			(project "sound_sensor"
+				(path "/92a3d6fa-5518-4ec1-881a-e49db38cf71d/3d02391a-5394-4175-b0ee-8056b71e5712"
+					(reference "#PWR101")
 					(unit 1)
 				)
 			)
@@ -8347,6 +9201,72 @@
 			(project "sound_sensor"
 				(path "/92a3d6fa-5518-4ec1-881a-e49db38cf71d/3d02391a-5394-4175-b0ee-8056b71e5712"
 					(reference "C5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 228.6 104.14 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "561dff79-ccf6-45da-852c-04eb5cd19f3a")
+		(property "Reference" "#PWR097"
+			(at 228.6 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 228.6 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 228.6 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 228.6 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 228.6 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "fd5f5270-cbed-4c3e-a801-3b95d06412c8")
+		)
+		(instances
+			(project "sound_sensor"
+				(path "/92a3d6fa-5518-4ec1-881a-e49db38cf71d/3d02391a-5394-4175-b0ee-8056b71e5712"
+					(reference "#PWR097")
 					(unit 1)
 				)
 			)
@@ -8566,6 +9486,72 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 218.44 33.02 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5f9467c3-f3cd-42c9-bec4-94f5e75b35b5")
+		(property "Reference" "#PWR094"
+			(at 213.36 34.29 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 213.36 33.02 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 218.44 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 218.44 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 218.44 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "2935b64d-ee20-4cc6-b62d-e64903e0a086")
+		)
+		(instances
+			(project "sound_sensor"
+				(path "/92a3d6fa-5518-4ec1-881a-e49db38cf71d/3d02391a-5394-4175-b0ee-8056b71e5712"
+					(reference "#PWR094")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 57.785 107.315 180)
 		(unit 1)
@@ -8695,6 +9681,151 @@
 			(project "sound_sensor"
 				(path "/92a3d6fa-5518-4ec1-881a-e49db38cf71d/3d02391a-5394-4175-b0ee-8056b71e5712"
 					(reference "#PWR08")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 266.7 53.34 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7b376e2a-4bfe-4529-9a71-f1d2613bc22e")
+		(property "Reference" "#PWR099"
+			(at 266.7 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 266.7 58.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 266.7 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 266.7 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 266.7 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "9ca6773a-ced1-468a-86bd-ebf999b0ebae")
+		)
+		(instances
+			(project "sound_sensor"
+				(path "/92a3d6fa-5518-4ec1-881a-e49db38cf71d/3d02391a-5394-4175-b0ee-8056b71e5712"
+					(reference "#PWR099")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic_MountingPin:Conn_01x05_MountingPin")
+		(at 228.6 88.9 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "8036b38e-1d8f-45ff-9a60-a4e6ade82650")
+		(property "Reference" "J10"
+			(at 228.6 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "COMM_UART"
+			(at 230.886 88.9 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_JST:JST_SH_SM05B-SRSS-TB_1x05-1MP_P1.00mm_Horizontal"
+			(at 228.6 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 228.6 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 228.6 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "06dea847-c516-4f3d-8118-5b948443f68c")
+		)
+		(pin "2"
+			(uuid "f797e293-9c32-42bc-8680-6a5eff67af36")
+		)
+		(pin "3"
+			(uuid "085ba868-05c0-43f6-8350-c8bacebdd1a6")
+		)
+		(pin "4"
+			(uuid "e4731e09-632a-4b19-a95c-67d2096d372b")
+		)
+		(pin "5"
+			(uuid "42d53972-3b2a-4a28-b9a0-13dff5056005")
+		)
+		(pin "MP"
+			(uuid "d55b9b67-e15c-4859-9026-bd1a25447ae5")
+		)
+		(instances
+			(project "sound_sensor"
+				(path "/92a3d6fa-5518-4ec1-881a-e49db38cf71d/3d02391a-5394-4175-b0ee-8056b71e5712"
+					(reference "J10")
 					(unit 1)
 				)
 			)
@@ -9131,6 +10262,82 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector_Generic_MountingPin:Conn_01x04_MountingPin")
+		(at 266.7 38.1 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a195c1be-34fc-4f86-8175-6e7da6307799")
+		(property "Reference" "J11"
+			(at 266.7 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "I2C2_EXT"
+			(at 269.24 38.1 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_JST:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal"
+			(at 266.7 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 266.7 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 266.7 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "82aa10de-04ed-4b80-9b58-499d10f08fb8")
+		)
+		(pin "2"
+			(uuid "2af72aa7-fc82-45a4-b650-28d8a2c7e22c")
+		)
+		(pin "3"
+			(uuid "efd3b3b7-c522-449a-ae73-ff0f3e254451")
+		)
+		(pin "4"
+			(uuid "1ad54440-61d8-460a-83bc-7b5de715a4d2")
+		)
+		(pin "MP"
+			(uuid "940934e9-ec34-45d5-98af-9e915dd43392")
+		)
+		(instances
+			(project "sound_sensor"
+				(path "/92a3d6fa-5518-4ec1-881a-e49db38cf71d/3d02391a-5394-4175-b0ee-8056b71e5712"
+					(reference "J11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 145.415 62.865 0)
 		(unit 1)
@@ -9334,6 +10541,72 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 218.44 86.36 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b6032240-a1ac-4f31-917a-7f6307e1d760")
+		(property "Reference" "#PWR096"
+			(at 213.36 87.63 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 213.36 86.36 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 218.44 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 218.44 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 218.44 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "48e77daa-726a-4d6c-bd56-0afd246370f5")
+		)
+		(instances
+			(project "sound_sensor"
+				(path "/92a3d6fa-5518-4ec1-881a-e49db38cf71d/3d02391a-5394-4175-b0ee-8056b71e5712"
+					(reference "#PWR096")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 26.67 129.54 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -9400,7 +10673,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 177.8 89.535 0)
+		(at 182.245 90.17 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -9409,7 +10682,7 @@
 		(fields_autoplaced yes)
 		(uuid "c51f71f6-c1d0-42c6-85a7-80d8877504cc")
 		(property "Reference" "#PWR034"
-			(at 177.8 95.885 0)
+			(at 182.245 96.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9418,7 +10691,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 177.7999 92.71 90)
+			(at 182.2449 93.345 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9427,7 +10700,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 177.8 89.535 0)
+			(at 182.245 90.17 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9436,7 +10709,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 177.8 89.535 0)
+			(at 182.245 90.17 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9445,7 +10718,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 177.8 89.535 0)
+			(at 182.245 90.17 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9467,7 +10740,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_02x06_Odd_Even")
-		(at 172.72 81.28 180)
+		(at 177.165 81.915 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
@@ -9476,7 +10749,7 @@
 		(fields_autoplaced yes)
 		(uuid "cb043b32-d478-4e22-8937-e2f31f5d3861")
 		(property "Reference" "J4"
-			(at 171.45 88.9 0)
+			(at 175.895 89.535 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9484,7 +10757,7 @@
 			)
 		)
 		(property "Value" "MCU_RIGHT"
-			(at 171.45 71.12 0)
+			(at 175.895 71.755 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9492,7 +10765,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x06_P2.54mm_Vertical"
-			(at 172.72 81.28 0)
+			(at 177.165 81.915 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9501,7 +10774,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 172.72 81.28 0)
+			(at 177.165 81.915 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9510,7 +10783,7 @@
 			)
 		)
 		(property "Description" "Generic connector, double row, 02x06, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 172.72 81.28 0)
+			(at 177.165 81.915 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9719,6 +10992,72 @@
 			(project "sound_sensor"
 				(path "/92a3d6fa-5518-4ec1-881a-e49db38cf71d/3d02391a-5394-4175-b0ee-8056b71e5712"
 					(reference "C7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 229.235 151.13 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "def54ca3-9807-4da9-b3f2-e5cf86043b46")
+		(property "Reference" "#PWR102"
+			(at 229.235 157.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 229.235 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 229.235 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 229.235 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 229.235 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "b8d085d2-ef23-442b-adf5-e106cbb5faaa")
+		)
+		(instances
+			(project "sound_sensor"
+				(path "/92a3d6fa-5518-4ec1-881a-e49db38cf71d/3d02391a-5394-4175-b0ee-8056b71e5712"
+					(reference "#PWR102")
 					(unit 1)
 				)
 			)
@@ -10013,7 +11352,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 173.99 29.21 0)
+		(at 221.615 135.89 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -10022,7 +11361,7 @@
 		(fields_autoplaced yes)
 		(uuid "ea1cc5d9-285b-4e89-9c1f-ed2007b2dbd7")
 		(property "Reference" "#PWR011"
-			(at 173.99 35.56 0)
+			(at 215.265 135.89 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10031,15 +11370,16 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 173.99 34.29 0)
+			(at 218.44 135.8899 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
-			(at 173.99 29.21 0)
+			(at 221.615 135.89 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10048,7 +11388,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 173.99 29.21 0)
+			(at 221.615 135.89 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10057,7 +11397,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 173.99 29.21 0)
+			(at 221.615 135.89 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10274,1281 +11614,6 @@
 			(project "sound_sensor"
 				(path "/92a3d6fa-5518-4ec1-881a-e49db38cf71d/3d02391a-5394-4175-b0ee-8056b71e5712"
 					(reference "C10")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic_MountingPin:Conn_01x07_MountingPin")
-		(at 228.6 38.1 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "0c0cf91e-8c2d-4e88-99d6-65b82ef1a821")
-		(property "Reference" "J9"
-			(at 228.6 27.94 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "LCD_SPI"
-			(at 229.87 48.26 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_JST:JST_SH_SM07B-SRSS-TB_1x07-1MP_P1.00mm_Horizontal"
-			(at 228.6 38.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 228.6 38.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x07, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 228.6 38.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "f67e5b90-a874-417e-9738-44b59e53cba8")
-		)
-		(pin "2"
-			(uuid "001216cf-36f8-4c71-a698-954543bd8287")
-		)
-		(pin "3"
-			(uuid "57b6797d-0a84-418c-a26b-a7a196ce2220")
-		)
-		(pin "4"
-			(uuid "ad690456-8553-4da5-8329-643f992f0637")
-		)
-		(pin "5"
-			(uuid "13bccdce-cd76-4353-b10c-82712bff8703")
-		)
-		(pin "6"
-			(uuid "13dcf21b-7b9a-4738-8e7b-775f24fa0fae")
-		)
-		(pin "7"
-			(uuid "27d1796c-dfd1-4f77-bff0-278e36bdbbfd")
-		)
-		(pin "MP"
-			(uuid "02b12816-cc96-48a0-9a20-631f0889166e")
-		)
-		(instances
-			(project "sound_sensor"
-				(path "/92a3d6fa-5518-4ec1-881a-e49db38cf71d/3d02391a-5394-4175-b0ee-8056b71e5712"
-					(reference "J9")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 223.52 30.48) (xy 218.44 30.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0065b1f4-d2e8-4740-9543-a7dbb189cf50")
-	)
-	(hierarchical_label "3v3_sys"
-		(shape input)
-		(at 218.44 30.48 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "23a03c5f-dc89-4f7b-b2c4-f51300b6a042")
-	)
-	(wire
-		(pts
-			(xy 223.52 33.02) (xy 218.44 33.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ad82d2e4-74ef-4851-bb2e-94e4f3209e35")
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 218.44 33.02 270)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "5f9467c3-f3cd-42c9-bec4-94f5e75b35b5")
-		(property "Reference" "#PWR094"
-			(at 213.36 34.29 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 213.36 33.02 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 218.44 33.02 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 218.44 33.02 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 218.44 33.02 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "2935b64d-ee20-4cc6-b62d-e64903e0a086")
-		)
-		(instances
-			(project "sound_sensor"
-				(path "/92a3d6fa-5518-4ec1-881a-e49db38cf71d/3d02391a-5394-4175-b0ee-8056b71e5712"
-					(reference "#PWR094")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 223.52 35.56) (xy 218.44 35.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3723dee0-866c-4c92-95e3-e9e7e672fae4")
-	)
-	(label "PA5"
-		(at 218.44 35.56 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "fe79bd67-ef11-47e9-b451-c818d0743c26")
-	)
-	(wire
-		(pts
-			(xy 223.52 38.1) (xy 218.44 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d5aa5ef8-cd66-4e62-a729-9bd82ec2563b")
-	)
-	(label "PA7"
-		(at 218.44 38.1 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "11e1e489-2001-4624-a8f5-44d063a34936")
-	)
-	(wire
-		(pts
-			(xy 223.52 40.64) (xy 218.44 40.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4cab3031-5aa5-4148-a6a4-b4af1dfd98ed")
-	)
-	(label "PA4"
-		(at 218.44 40.64 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "6e682da7-e885-40d9-9aac-4453e3206fe4")
-	)
-	(wire
-		(pts
-			(xy 223.52 43.18) (xy 218.44 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e066112b-edd0-4c57-922b-233cb26315d4")
-	)
-	(label "PA3"
-		(at 218.44 43.18 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "557884e9-5849-44b8-9be0-5e8cdf7a54c7")
-	)
-	(wire
-		(pts
-			(xy 223.52 45.72) (xy 218.44 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c518ccb1-04eb-4b01-a782-9fd0e66e24ed")
-	)
-	(label "PB0"
-		(at 218.44 45.72 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "a0474ecd-d65c-4168-bafb-6cf8f76212bf")
-	)
-	(wire
-		(pts
-			(xy 228.6 50.8) (xy 228.6 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9bb68def-9435-45c1-8a4f-46a5e7b7e003")
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 228.6 55.88 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "443e0b55-1f78-4f3d-b5b3-a32100779853")
-		(property "Reference" "#PWR095"
-			(at 228.6 62.23 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 228.6 60.96 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 228.6 55.88 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 228.6 55.88 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 228.6 55.88 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "3d2c2789-bc1f-43bf-9c79-6237520c05a7")
-		)
-		(instances
-			(project "sound_sensor"
-				(path "/92a3d6fa-5518-4ec1-881a-e49db38cf71d/3d02391a-5394-4175-b0ee-8056b71e5712"
-					(reference "#PWR095")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic_MountingPin:Conn_01x05_MountingPin")
-		(at 228.6 88.9 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "8036b38e-1d8f-45ff-9a60-a4e6ade82650")
-		(property "Reference" "J10"
-			(at 228.6 81.28 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "COMM_UART"
-			(at 229.87 96.52 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_JST:JST_SH_SM05B-SRSS-TB_1x05-1MP_P1.00mm_Horizontal"
-			(at 228.6 88.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 228.6 88.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 228.6 88.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "06dea847-c516-4f3d-8118-5b948443f68c")
-		)
-		(pin "2"
-			(uuid "f797e293-9c32-42bc-8680-6a5eff67af36")
-		)
-		(pin "3"
-			(uuid "085ba868-05c0-43f6-8350-c8bacebdd1a6")
-		)
-		(pin "4"
-			(uuid "e4731e09-632a-4b19-a95c-67d2096d372b")
-		)
-		(pin "5"
-			(uuid "42d53972-3b2a-4a28-b9a0-13dff5056005")
-		)
-		(pin "MP"
-			(uuid "d55b9b67-e15c-4859-9026-bd1a25447ae5")
-		)
-		(instances
-			(project "sound_sensor"
-				(path "/92a3d6fa-5518-4ec1-881a-e49db38cf71d/3d02391a-5394-4175-b0ee-8056b71e5712"
-					(reference "J10")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 223.52 83.82) (xy 218.44 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "110abb39-011a-4d82-8704-d3f8be0b48c1")
-	)
-	(hierarchical_label "3v3_sys"
-		(shape input)
-		(at 218.44 83.82 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "b4b6a958-e667-4591-b4a8-b4d17a6d6544")
-	)
-	(wire
-		(pts
-			(xy 223.52 86.36) (xy 218.44 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6a776727-3e68-47a4-a94f-feab0be2fd2c")
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 218.44 86.36 270)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b6032240-a1ac-4f31-917a-7f6307e1d760")
-		(property "Reference" "#PWR096"
-			(at 213.36 87.63 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 213.36 86.36 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 218.44 86.36 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 218.44 86.36 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 218.44 86.36 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "48e77daa-726a-4d6c-bd56-0afd246370f5")
-		)
-		(instances
-			(project "sound_sensor"
-				(path "/92a3d6fa-5518-4ec1-881a-e49db38cf71d/3d02391a-5394-4175-b0ee-8056b71e5712"
-					(reference "#PWR096")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 223.52 88.9) (xy 218.44 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "903f92fa-cbfc-4f05-b038-b8271003d9a6")
-	)
-	(label "PA9"
-		(at 218.44 88.9 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "66d85064-b900-4a2a-aea7-acaaca15c69f")
-	)
-	(wire
-		(pts
-			(xy 223.52 91.44) (xy 218.44 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e92cdd6e-06a4-40a2-88e0-840a08a59787")
-	)
-	(label "PA10"
-		(at 218.44 91.44 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "ae2a3396-c7bd-43ad-8f50-e5b05f70b564")
-	)
-	(wire
-		(pts
-			(xy 223.52 93.98) (xy 218.44 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "463c428b-dacd-40d6-889f-edd9e96c1dc7")
-	)
-	(label "PA8"
-		(at 218.44 93.98 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "72fbf992-3fd1-4ce9-8c97-4094717fddd6")
-	)
-	(wire
-		(pts
-			(xy 228.6 99.06) (xy 228.6 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "46419136-b25f-4a74-a50c-b1b6d855ad1a")
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 228.6 104.14 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "561dff79-ccf6-45da-852c-04eb5cd19f3a")
-		(property "Reference" "#PWR097"
-			(at 228.6 110.49 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 228.6 109.22 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 228.6 104.14 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 228.6 104.14 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 228.6 104.14 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "fd5f5270-cbed-4c3e-a801-3b95d06412c8")
-		)
-		(instances
-			(project "sound_sensor"
-				(path "/92a3d6fa-5518-4ec1-881a-e49db38cf71d/3d02391a-5394-4175-b0ee-8056b71e5712"
-					(reference "#PWR097")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic_MountingPin:Conn_01x04_MountingPin")
-		(at 266.7 38.1 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "a195c1be-34fc-4f86-8175-6e7da6307799")
-		(property "Reference" "J11"
-			(at 266.7 33.02 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "I2C1_EXT"
-			(at 267.97 45.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_JST:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal"
-			(at 266.7 38.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 266.7 38.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 266.7 38.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "82aa10de-04ed-4b80-9b58-499d10f08fb8")
-		)
-		(pin "2"
-			(uuid "2af72aa7-fc82-45a4-b650-28d8a2c7e22c")
-		)
-		(pin "3"
-			(uuid "efd3b3b7-c522-449a-ae73-ff0f3e254451")
-		)
-		(pin "4"
-			(uuid "1ad54440-61d8-460a-83bc-7b5de715a4d2")
-		)
-		(pin "MP"
-			(uuid "940934e9-ec34-45d5-98af-9e915dd43392")
-		)
-		(instances
-			(project "sound_sensor"
-				(path "/92a3d6fa-5518-4ec1-881a-e49db38cf71d/3d02391a-5394-4175-b0ee-8056b71e5712"
-					(reference "J11")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 261.62 35.56) (xy 256.54 35.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1b1ff4e0-3192-481e-91db-cb7ed5be71fd")
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 256.54 35.56 270)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "36378f1d-67f2-4e43-88c7-ac64f7189106")
-		(property "Reference" "#PWR098"
-			(at 251.46 36.83 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 251.46 35.56 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 256.54 35.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 256.54 35.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 256.54 35.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "509653a4-727a-4928-8380-1d969b94bf17")
-		)
-		(instances
-			(project "sound_sensor"
-				(path "/92a3d6fa-5518-4ec1-881a-e49db38cf71d/3d02391a-5394-4175-b0ee-8056b71e5712"
-					(reference "#PWR098")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 261.62 38.1) (xy 256.54 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "32474ad5-ccf8-4036-b087-d304b1822a9a")
-	)
-	(hierarchical_label "3v3_sys"
-		(shape input)
-		(at 256.54 38.1 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "ffd22709-61d3-4525-aa5b-eaa8a4093237")
-	)
-	(wire
-		(pts
-			(xy 261.62 40.64) (xy 256.54 40.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d487ed7c-cbd3-4056-91bd-3f11be369614")
-	)
-	(label "PB9"
-		(at 256.54 40.64 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "72331fdd-682f-4d00-9450-798343c2d39f")
-	)
-	(wire
-		(pts
-			(xy 261.62 43.18) (xy 256.54 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3915fe11-13a1-4c0a-a593-3f2c73f83a6d")
-	)
-	(label "PB8"
-		(at 256.54 43.18 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "247091ad-2b60-47a9-b900-0273c2fe5eaa")
-	)
-	(wire
-		(pts
-			(xy 266.7 48.26) (xy 266.7 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "357bb242-281d-437f-9b97-f1a15c35bc37")
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 266.7 53.34 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "7b376e2a-4bfe-4529-9a71-f1d2613bc22e")
-		(property "Reference" "#PWR099"
-			(at 266.7 59.69 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 266.7 58.42 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 266.7 53.34 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 266.7 53.34 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 266.7 53.34 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "9ca6773a-ced1-468a-86bd-ebf999b0ebae")
-		)
-		(instances
-			(project "sound_sensor"
-				(path "/92a3d6fa-5518-4ec1-881a-e49db38cf71d/3d02391a-5394-4175-b0ee-8056b71e5712"
-					(reference "#PWR099")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic_MountingPin:Conn_01x05_MountingPin")
-		(at 266.7 88.9 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3f291882-3f7f-47ae-a717-bb690baa0094")
-		(property "Reference" "J12"
-			(at 266.7 81.28 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GPIO_TIM"
-			(at 267.97 96.52 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_JST:JST_SH_SM05B-SRSS-TB_1x05-1MP_P1.00mm_Horizontal"
-			(at 266.7 88.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 266.7 88.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 266.7 88.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "73fa4646-1bec-4de5-9daf-a065b9918118")
-		)
-		(pin "2"
-			(uuid "e03c4e07-9bf8-43da-b6d4-7c47d92f7a9a")
-		)
-		(pin "3"
-			(uuid "b119eea4-e1fc-4407-bedb-2864e6cfcf54")
-		)
-		(pin "4"
-			(uuid "3c592abe-7b49-492a-ad1a-1f86f8291148")
-		)
-		(pin "5"
-			(uuid "9ac1a218-e46f-4756-8599-35897b26912e")
-		)
-		(pin "MP"
-			(uuid "27e35a7d-5b7b-4d96-9246-aa9879b27ced")
-		)
-		(instances
-			(project "sound_sensor"
-				(path "/92a3d6fa-5518-4ec1-881a-e49db38cf71d/3d02391a-5394-4175-b0ee-8056b71e5712"
-					(reference "J12")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 261.62 83.82) (xy 256.54 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e9e534ba-c709-4189-89bb-c25b2722552d")
-	)
-	(hierarchical_label "3v3_sys"
-		(shape input)
-		(at 256.54 83.82 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "6a3b5525-1dad-4f57-85ee-ecde44a16412")
-	)
-	(wire
-		(pts
-			(xy 261.62 86.36) (xy 256.54 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b9910955-0aac-4f34-a61d-7222116e319c")
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 256.54 86.36 270)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "15ac0ae5-e0b4-4e16-9567-747cccd0c448")
-		(property "Reference" "#PWR100"
-			(at 251.46 87.63 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 251.46 86.36 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 256.54 86.36 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 256.54 86.36 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 256.54 86.36 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "f213cb18-e0fa-446c-9049-b22a18359534")
-		)
-		(instances
-			(project "sound_sensor"
-				(path "/92a3d6fa-5518-4ec1-881a-e49db38cf71d/3d02391a-5394-4175-b0ee-8056b71e5712"
-					(reference "#PWR100")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 261.62 88.9) (xy 256.54 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e4f06ba0-4c3d-42b8-a53c-596ac5b79bc8")
-	)
-	(label "PA15"
-		(at 256.54 88.9 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "d074b480-d5c7-4470-b4a0-e97ae416677d")
-	)
-	(wire
-		(pts
-			(xy 261.62 91.44) (xy 256.54 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1fbe32f5-86be-4b9d-a800-ad70a58050d4")
-	)
-	(label "PB10"
-		(at 256.54 91.44 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "ef96ec42-c1d2-449f-b7bd-efe75c9461b8")
-	)
-	(wire
-		(pts
-			(xy 261.62 93.98) (xy 256.54 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "eb7e93cf-9722-4fa8-b3c7-0a6408f333cd")
-	)
-	(label "PC13"
-		(at 256.54 93.98 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "8ee2b236-1d14-463b-9aab-657564485b68")
-	)
-	(wire
-		(pts
-			(xy 266.7 99.06) (xy 266.7 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "433eca16-c81f-458f-9ea6-d411e26f91e1")
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 266.7 104.14 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "45e688f7-3e8e-49ba-b4b3-c646ab73780f")
-		(property "Reference" "#PWR101"
-			(at 266.7 110.49 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 266.7 109.22 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 266.7 104.14 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 266.7 104.14 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 266.7 104.14 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "f8d85de9-bdb9-4767-aed1-569cbf372c91")
-		)
-		(instances
-			(project "sound_sensor"
-				(path "/92a3d6fa-5518-4ec1-881a-e49db38cf71d/3d02391a-5394-4175-b0ee-8056b71e5712"
-					(reference "#PWR101")
 					(unit 1)
 				)
 			)
