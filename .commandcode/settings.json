@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__agent-bus__check_inbox",
+      "mcp__agent-bus__wait_for_message",
+      "mcp__agent-bus__ack_message"
+    ],
+    "deny": [],
+    "defaultMode": "default"
+  }
+}

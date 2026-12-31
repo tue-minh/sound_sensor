@@ -52209,9 +52209,9 @@
 		(at 54.61 43.18 0)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
+		(in_bom no)
+		(on_board no)
+		(dnp yes)
 		(uuid "cd68647a-08c7-4732-8a4d-48768e999afb")
 		(property "Reference" "TP1"
 			(at 57.912 39.37 0)
