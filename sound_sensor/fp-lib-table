@@ -3,4 +3,5 @@
   (lib (name "TLV320AIC3204IRHBR")(type "KiCad")(uri "${KIPRJMOD}/lib/TLV320AIC3204IRHBR")(options "")(descr ""))
   (lib (name "tue_sw")(type "KiCad")(uri "${KIPRJMOD}/lib/switch")(options "")(descr ""))
   (lib (name "stm32")(type "KiCad")(uri "${KIPRJMOD}/lib/STM32F411CCU6TR/KiCad")(options "")(descr ""))
+  (lib (name "tue_logo")(type "KiCad")(uri "${KIPRJMOD}/lib/tue_logo.pretty")(options "")(descr ""))
 )
