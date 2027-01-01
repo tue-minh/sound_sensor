@@ -1084,6 +1084,12 @@
 		(uuid "0bc200c2-c840-4959-a5f2-cdd1d4080712")
 	)
 	(junction
+		(at 58.42 48.26)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2c9ee48a-acda-4830-bde6-a9aa92a8eb7c")
+	)
+	(junction
 		(at 54.61 48.26)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1155,6 +1161,16 @@
 	)
 	(wire
 		(pts
+			(xy 58.42 48.26) (xy 61.595 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "35964e4d-c3b8-425d-8f5f-bfa46f016fb8")
+	)
+	(wire
+		(pts
 			(xy 134.62 38.1) (xy 134.62 45.085)
 		)
 		(stroke
@@ -1205,7 +1221,17 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 48.26) (xy 61.595 48.26)
+			(xy 58.42 30.48) (xy 101.6 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "63c914f2-7b83-4c72-a1e7-3f817d49dba5")
+	)
+	(wire
+		(pts
+			(xy 54.61 48.26) (xy 58.42 48.26)
 		)
 		(stroke
 			(width 0)
@@ -1282,6 +1308,16 @@
 			(type default)
 		)
 		(uuid "9c3788eb-4cbb-4eee-988a-11c443d8059f")
+	)
+	(wire
+		(pts
+			(xy 58.42 48.26) (xy 58.42 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a1e5ba45-575d-43b8-9989-32772c38ce89")
 	)
 	(wire
 		(pts
@@ -52336,6 +52372,48 @@
 		)
 	)
 	(sheet
+		(at 61.595 66.04)
+		(size 20.32 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 255 255 194 1.0000)
+		)
+		(uuid "2bc19bf3-a6dd-49c6-adb8-369631e526e3")
+		(property "Sheetname" "ui_board"
+			(at 61.595 65.3284 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ui_board.kicad_sch"
+			(at 61.595 76.7846 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "sound_sensor"
+				(path "/92a3d6fa-5518-4ec1-881a-e49db38cf71d"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
 		(at 101.6 45.085)
 		(size 36.83 18.415)
 		(exclude_from_sim no)
@@ -52611,6 +52689,16 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "5v" input
+			(at 101.6 30.48 180)
+			(uuid "2acaa694-2b90-4898-bdcf-f2f9bc5e7a05")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(pin "3v3_analog" input

@@ -732,6 +732,10 @@
     [
       "802301aa-b722-40aa-bd0d-a7dcaf1cdd58",
       "power"
+    ],
+    [
+      "2bc19bf3-a6dd-49c6-adb8-369631e526e3",
+      "ui_board"
     ]
   ],
   "text_variables": {}
